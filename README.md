@@ -54,6 +54,18 @@ streamlit run frontend/app.py             # Terminal 2 (dashboard)
 ```
 Drop real models into `models/` and restart the API; they are picked up automatically.
 
+## Role 1: data preparation and ethics
+
+The complete Role 1 handoff is documented in [`README_ROLE1.md`](README_ROLE1.md). It includes the
+validated BRFSS data, synthetic demo identities, disjoint member/non-member splits for 500, 2,000
+and 10,000 records, the shadow pool, k-anonymity results, and the Data and Ethics report.
+
+To reproduce the Role 1 outputs:
+
+```bash
+python prepare_data.py
+```
+
 ## API
 Endpoints: `GET /health`, `GET /models`, `POST /predict`, `GET /logs?limit=50`.
 

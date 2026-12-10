@@ -1,0 +1,67 @@
+{
+  "input_file": "C:\\Users\\Rükiye\\Desktop\\diabetes-privacy-project\\dp-team-project\\data\\diabetes_binary_5050split_health_indicators_BRFSS2015.csv",
+  "input_sha256": "873128ba0264d66a8b09bb6158f21fd4bedc10459d1ed5ecad3b94167a9539b4",
+  "python_version": "3.14.3",
+  "pandas_version": "3.1.2",
+  "raw_rows": 70692,
+  "columns": 22,
+  "features": 21,
+  "target": "Diabetes_binary",
+  "feature_order": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "raw_missing_cells": 0,
+  "removed_duplicate_rows": 1635,
+  "clean_rows": 69057,
+  "remaining_duplicates": 0,
+  "clean_class_distribution": [
+    {
+      "stage": "clean",
+      "class": 0,
+      "count": 33960,
+      "percentage": 49.1768
+    },
+    {
+      "stage": "clean",
+      "class": 1,
+      "count": 35097,
+      "percentage": 50.8232
+    }
+  ],
+  "notes": [
+    "Exact duplicate profiles were removed as required by the project; identical profiles do not prove identical people.",
+    "No imputation, scaling, clipping or class rebalancing was performed.",
+    "Numeric whole-number fields were saved as integers; the original CSV was not modified.",
+    "Observed min/max values are descriptive statistics, not automatically valid DP bounds.",
+    "BMI requires an explicitly documented finite public clipping interval before DP training.",
+    "K-anonymity was measured on the cleaned full dataset using Age, Sex, Income and Education.",
+    "Counts of small groups refer to records, not just the number of groups; groups below 5 include singletons.",
+    "Uniqueness here concerns this dataset and these four fields, not proven identification in a population.",
+    "Recompute k-anonymity for any separately released subset; these results do not certify other releases."
+  ],
+  "sources": [
+    "https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset",
+    "https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators",
+    "https://www.cdc.gov/brfss/annual_data/2015/pdf/codebook15_llcp.pdf"
+  ]
+}

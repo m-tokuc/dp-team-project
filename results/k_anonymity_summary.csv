@@ -1,0 +1,2 @@
+﻿dataset,quasi_identifiers,records,equivalence_classes,minimum_group_size,unique_records,unique_records_percentage,records_in_groups_below_5,records_in_groups_below_5_percentage
+clean_full_dataset,"Age, Sex, Income, Education",69057,1054,1,75,0.1086,398,0.5763

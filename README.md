@@ -24,7 +24,7 @@ Streamlit (frontend/app.py) --HTTP--> FastAPI (backend/main.py) --> models/*.job
 ## Repository layout and ownership
 | Folder | Owner | Contents |
 |---|---|---|
-| `data/` | Role 1 – Data | `sample_patients.csv` and per-size member / non-member CSVs |
+| `data/` | Role 1 – Data | CDC BRFSS 2015 data, `model_schema.json`, per-size member / non-member splits, shadow pool |
 | `models/` | Role 2 – Model, Role 3 – DP | `.joblib` models |
 | `attacks/` | Role 4 – Attack | threshold and shadow-model attack scripts |
 | `backend/` | Role 5 – Application | FastAPI service + SQLite logging |
@@ -33,26 +33,49 @@ Streamlit (frontend/app.py) --HTTP--> FastAPI (backend/main.py) --> models/*.job
 | `results/` | Everyone | figures and tables |
 
 ## Conventions (important)
+**Dataset:** CDC Diabetes Health Indicators (BRFSS 2015, 50/50 split), target `Diabetes_binary`.
+The single source of truth for features and bounds is [`data/model_schema.json`](data/model_schema.json).
+
+**Hospital sizes** (training members = `data/splits/<n>/members.csv`, held-out = `nonmembers.csv`):
+
+| Size key | Members | Non-members |
+|---|---|---|
+| `small` | 500 | 500 |
+| `medium` | 2,000 | 2,000 |
+| `large` | 10,000 | 10,000 |
+
 **Model file naming:**
 `models/{small|medium|large}_{normal|tuned|dp_eps_10.0|dp_eps_5.0|dp_eps_2.0|dp_eps_1.0|dp_eps_0.5}.joblib`
 
-Models must be scikit-learn compatible (`predict_proba`) and trained with this **exact feature order**:
-`Pregnancies, Glucose, BloodPressure, SkinThickness, Insulin, BMI, DiabetesPedigreeFunction, Age`
+Models must be scikit-learn compatible (`predict_proba`, classes `0/1`) and trained on these **21 features in this exact order**
+(use `load_data.load_model_data()`; never train on `record_id`, `synthetic_name`, `synthetic_id`, `synthetic_city`):
 
-**`data/sample_patients.csv` columns:** `PatientID` (`AGU-XXXX`), `FullName`, the 8 features, `Outcome`, `IsMember`.
+```
+HighBP, HighChol, CholCheck, BMI, Smoker, Stroke, HeartDiseaseorAttack, PhysActivity, Fruits, Veggies,
+HvyAlcoholConsump, AnyHealthcare, NoDocbcCost, GenHlth, MentHlth, PhysHlth, DiffWalk, Sex, Age, Education, Income
+```
 
-In the demo, the ground-truth members of a hospital size are the first N rows with `IsMember == 1`
-(small 100, medium 250, large 500). If per-size CSVs are provided, update the selection in `frontend/app.py`.
+Coding: binary features are `0/1`; `BMI` in `[0, 100]` (project clipping policy, also applied by the API);
+`GenHlth` 1–5 (1 = excellent); `MentHlth`, `PhysHlth` 0–30 days; `Sex` 0 = female, 1 = male;
+`Age` 1–13 (5-year groups, 1 = 18–24, 13 = 80+); `Education` 1–6; `Income` 1–8. See `data/data_dictionary.csv`.
+
+Models may be trained on a pandas DataFrame (named columns) or a NumPy array; the API handles both.
+
+The dashboard's membership audit uses the same split files as ground truth, so attacks in the UI are
+evaluated against the real training set of each hospital size.
 
 ## Setup and run
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python scripts/create_dummy_models.py     # temporary synthetic data + 21 dummy models
+python scripts/create_dummy_models.py     # optional: 21 placeholder models trained on the real splits
 uvicorn backend.main:app --reload         # Terminal 1 (API on :8000, docs at /docs)
 streamlit run frontend/app.py             # Terminal 2 (dashboard)
 ```
 Drop real models into `models/` and restart the API; they are picked up automatically.
+
+> The models currently in `models/` are **placeholders** (plain RandomForests; the `dp_eps_*` files are
+> NOT differentially private). Roles 2 and 3 overwrite them with the same file names.
 
 ## Role 1: data preparation and ethics
 
@@ -77,11 +100,15 @@ Response modes for `POST /predict`:
 ```bash
 curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" -d '{
   "hospital_size": "medium", "model_type": "dp_eps_1.0", "response_mode": "full_probability",
-  "features": {"Pregnancies": 2, "Glucose": 130, "BloodPressure": 70, "SkinThickness": 20,
-               "Insulin": 80, "BMI": 30.5, "DiabetesPedigreeFunction": 0.5, "Age": 40}}'
+  "features": {"HighBP": 1, "HighChol": 1, "CholCheck": 1, "BMI": 31, "Smoker": 0, "Stroke": 0,
+               "HeartDiseaseorAttack": 0, "PhysActivity": 1, "Fruits": 1, "Veggies": 1,
+               "HvyAlcoholConsump": 0, "AnyHealthcare": 1, "NoDocbcCost": 0, "GenHlth": 3,
+               "MentHlth": 0, "PhysHlth": 5, "DiffWalk": 0, "Sex": 1, "Age": 9,
+               "Education": 5, "Income": 6}}'
 ```
 ```json
 {"hospital_size":"medium","model_type":"dp_eps_1.0","response_mode":"full_probability",
  "prediction":1,"probability":0.5812,"risk_label":null}
 ```
-Unknown models return HTTP 404 (`Model not found: <size>_<type>`). Every request is logged to SQLite.
+Unknown models return HTTP 404 (`Model not found: <size>_<type>`). Out-of-range feature values return
+HTTP 422 (bounds from `model_schema.json`). Every request is logged to SQLite.

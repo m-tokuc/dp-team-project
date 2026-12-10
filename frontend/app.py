@@ -8,9 +8,38 @@ import streamlit as st
 
 API = "http://localhost:8000"
 ROOT = Path(__file__).resolve().parent.parent
-FEATURES = ["Pregnancies", "Glucose", "BloodPressure", "SkinThickness",
-            "Insulin", "BMI", "DiabetesPedigreeFunction", "Age"]
-SIZES = {"small": 100, "medium": 250, "large": 500}
+DATA = ROOT / "data"
+# Exact model input order (data/model_schema.json -> feature_columns)
+FEATURES = ["HighBP", "HighChol", "CholCheck", "BMI", "Smoker", "Stroke", "HeartDiseaseorAttack",
+            "PhysActivity", "Fruits", "Veggies", "HvyAlcoholConsump", "AnyHealthcare", "NoDocbcCost",
+            "GenHlth", "MentHlth", "PhysHlth", "DiffWalk", "Sex", "Age", "Education", "Income"]
+# Hospital size -> number of training members (data/splits/<n>/members.csv)
+SIZES = {"small": 500, "medium": 2000, "large": 10000}
+DEMO_POOL = 150  # members + 150 non-members shown in the patient picker
+
+AGE_CODES = {1: "18-24", 2: "25-29", 3: "30-34", 4: "35-39", 5: "40-44", 6: "45-49", 7: "50-54",
+             8: "55-59", 9: "60-64", 10: "65-69", 11: "70-74", 12: "75-79", 13: "80+"}
+GENHLTH_CODES = {1: "Excellent", 2: "Very good", 3: "Good", 4: "Fair", 5: "Poor"}
+EDU_CODES = {1: "Never attended / kindergarten", 2: "Grades 1-8", 3: "Grades 9-11",
+             4: "Grade 12 / GED", 5: "College 1-3 years", 6: "College 4+ years"}
+INCOME_CODES = {1: "< $10k", 2: "$10k-15k", 3: "$15k-20k", 4: "$20k-25k", 5: "$25k-35k",
+                6: "$35k-50k", 7: "$50k-75k", 8: "≥ $75k"}
+BINARY_GROUPS = {
+    "Cardiometabolic history": {
+        "HighBP": "High blood pressure", "HighChol": "High cholesterol",
+        "CholCheck": "Cholesterol check in past 5 years", "Stroke": "Ever had a stroke",
+        "HeartDiseaseorAttack": "Coronary heart disease / MI"},
+    "Lifestyle": {
+        "Smoker": "Smoked ≥ 100 cigarettes in life", "PhysActivity": "Physical activity in past 30 days",
+        "Fruits": "Fruit ≥ 1 per day", "Veggies": "Vegetables ≥ 1 per day",
+        "HvyAlcoholConsump": "Heavy alcohol consumption"},
+    "Access to care & mobility": {
+        "AnyHealthcare": "Has any health coverage", "NoDocbcCost": "Skipped doctor due to cost",
+        "DiffWalk": "Difficulty walking / climbing stairs"},
+}
+DEFAULTS = dict(HighBP=1, HighChol=0, CholCheck=1, BMI=28.0, Smoker=0, Stroke=0, HeartDiseaseorAttack=0,
+                PhysActivity=1, Fruits=1, Veggies=1, HvyAlcoholConsump=0, AnyHealthcare=1, NoDocbcCost=0,
+                GenHlth=3, MentHlth=2, PhysHlth=3, DiffWalk=0, Sex=0, Age=8, Education=5, Income=6)
 DP_MODELS = ["dp_eps_10.0", "dp_eps_5.0", "dp_eps_2.0", "dp_eps_1.0", "dp_eps_0.5"]
 MODEL_TYPES = ["normal", "tuned"] + DP_MODELS
 MODES = ["full_probability", "rounded_risk", "label_only"]
@@ -80,15 +109,22 @@ def predict(size, model_type, mode, features):
 
 
 @st.cache_data
-def load_patients():
-    return pd.read_csv(ROOT / "data" / "sample_patients.csv")
+def load_split(n):
+    """Role 1's disjoint member/non-member files for one hospital size, with ground truth."""
+    base = DATA / "splits" / str(n)
+    mem = pd.read_csv(base / "members.csv", encoding="utf-8-sig").assign(IsMember=1)
+    non = pd.read_csv(base / "nonmembers.csv", encoding="utf-8-sig").assign(IsMember=0)
+    return pd.concat([mem, non], ignore_index=True)
 
 
 def patient_features(row):
-    f = {k: float(row[k]) for k in FEATURES}
-    f["Pregnancies"] = int(f["Pregnancies"])
-    f["Age"] = int(f["Age"])
+    f = {k: int(row[k]) for k in FEATURES}
+    f["BMI"] = float(row["BMI"])
     return f
+
+
+def patient_label(row):
+    return f"{row.synthetic_name} — {row.synthetic_id[:12]} ({row.record_id})"
 
 
 def confidence(prob):
@@ -127,7 +163,7 @@ html(f"""
 <div class="hero"><h1>AGU Hospital — Diabetes Risk API &amp; Privacy Audit Lab</h1>
 <p>Prediction service, live membership inference attacks and differential privacy defences in one dashboard.</p></div>
 <div class="mini-grid">
-<div class="mini"><div class="t">Active Models</div><div class="v">{n_models} loaded</div><div class="s">small · medium · large</div></div>
+<div class="mini"><div class="t">Active Models</div><div class="v">{n_models} loaded</div><div class="s">CDC BRFSS 2015 · 21 features · 500 / 2k / 10k members</div></div>
 <div class="mini"><div class="t">Differential Privacy Engine</div><div class="v">ε = 10 · 5 · 2 · 1 · 0.5</div><div class="s">5 privacy budgets per hospital</div></div>
 <div class="mini"><div class="t">Audit Logging</div><div class="v">SQLite · every query</div><div class="s">live view in the Logs tab</div></div>
 </div>
@@ -143,30 +179,46 @@ tab1, tab2, tab3 = st.tabs(["🏥 Clinical Risk Calculator",
 
 # ---------------- Tab 1 ----------------
 with tab1:
-    params = {
-        "Pregnancies": ("Pregnancies [count]", "Number of pregnancies", 2, 0, 20, 1),
-        "Glucose": ("Glucose [mg/dL]", "Plasma glucose, 2h OGTT", 120.0, 0.0, 300.0, 1.0),
-        "BloodPressure": ("Blood Pressure [mmHg]", "Diastolic blood pressure", 70.0, 0.0, 200.0, 1.0),
-        "SkinThickness": ("Skin Thickness [mm]", "Triceps skin-fold thickness", 20.0, 0.0, 100.0, 1.0),
-        "Insulin": ("Insulin [µU/mL]", "2-hour serum insulin", 80.0, 0.0, 900.0, 1.0),
-        "BMI": ("BMI [kg/m²]", "Body mass index", 28.5, 10.0, 70.0, 0.1),
-        "DiabetesPedigreeFunction": ("Diabetes Pedigree [score]", "Genetic predisposition score", 0.45, 0.0, 2.5, 0.01),
-        "Age": ("Age [years]", "Patient age", 35, 18, 100, 1),
-    }
     left, right = st.columns([3, 2], gap="large")
     with left:
         with st.form("risk_form"):
-            c1, c2 = st.columns(2)
             vals = {}
-            for i, (k, (label, hint, d, lo, hi, step)) in enumerate(params.items()):
-                with (c1 if i % 2 == 0 else c2):
-                    vals[k] = st.number_input(label, lo, hi, d, step=step, help=hint)
-                    st.caption(hint)
+            st.markdown("**Demographics & body measures**")
+            d1, d2, d3 = st.columns(3)
+            vals["Sex"] = d1.selectbox("Sex", [0, 1], index=DEFAULTS["Sex"],
+                                       format_func=lambda v: "Female" if v == 0 else "Male")
+            vals["Age"] = d2.selectbox("Age group [years]", list(AGE_CODES), index=DEFAULTS["Age"] - 1,
+                                       format_func=lambda v: AGE_CODES[v])
+            vals["BMI"] = d3.number_input("BMI [kg/m²]", 10.0, 100.0, DEFAULTS["BMI"], step=0.5,
+                                          help="Body mass index (clipped to [0, 100] by project policy)")
+            d4, d5 = st.columns(2)
+            vals["Education"] = d4.selectbox("Education", list(EDU_CODES), index=DEFAULTS["Education"] - 1,
+                                             format_func=lambda v: EDU_CODES[v])
+            vals["Income"] = d5.selectbox("Household income [USD / year]", list(INCOME_CODES),
+                                          index=DEFAULTS["Income"] - 1, format_func=lambda v: INCOME_CODES[v])
+
+            st.markdown("**Self-reported health status**")
+            h1, h2, h3 = st.columns(3)
+            vals["GenHlth"] = h1.selectbox("General health", list(GENHLTH_CODES), index=DEFAULTS["GenHlth"] - 1,
+                                           format_func=lambda v: f"{v} — {GENHLTH_CODES[v]}")
+            vals["MentHlth"] = h2.slider("Poor mental health [days / 30]", 0, 30, DEFAULTS["MentHlth"])
+            vals["PhysHlth"] = h3.slider("Poor physical health [days / 30]", 0, 30, DEFAULTS["PhysHlth"])
+
+            gcols = st.columns(len(BINARY_GROUPS))
+            for col, (group, items) in zip(gcols, BINARY_GROUPS.items()):
+                with col:
+                    st.markdown(f"**{group}**")
+                    for k, label in items.items():
+                        vals[k] = int(st.checkbox(label, value=bool(DEFAULTS[k]), key=f"f_{k}"))
+
+            st.markdown("**Query settings**")
             s1, s2, s3 = st.columns(3)
-            size = s1.selectbox("Hospital size", list(SIZES))
+            size = s1.selectbox("Hospital size", list(SIZES),
+                                format_func=lambda s: f"{s} ({SIZES[s]:,} patients)")
             mtype = s2.selectbox("Model type", MODEL_TYPES)
             mode = s3.selectbox("Response mode", MODES)
             go = st.form_submit_button("Calculate Risk", type="primary")
+            vals = {k: vals[k] for k in FEATURES}  # keep schema order in the JSON preview
     with right:
         if go:
             try:
@@ -195,21 +247,27 @@ with tab1:
 
 # ---------------- Tab 2 ----------------
 with tab2:
-    df = load_patients().copy()
     st.markdown("#### A · Single Patient Re-identification / Membership Audit")
     a1, a2, a3 = st.columns(3)
-    size = a1.selectbox("Hospital size", list(SIZES), key="atk_size")
+    size = a1.selectbox("Hospital size", list(SIZES), key="atk_size",
+                        format_func=lambda s: f"{s} ({SIZES[s]:,} training patients)")
     thr = a2.slider("Confidence Threshold", 0.50, 1.00, 0.80, 0.01)
     dp_model = a3.selectbox("DP model to compare", DP_MODELS, index=3)
 
-    member_idx = df.index[df.IsMember == 1][: SIZES[size]]
-    df["_member"] = df.index.isin(member_idx).astype(int)
-    names = (df.PatientID + " - " + df.FullName).to_dict()
-    choice = st.selectbox("Patient (PatientID - FullName)", df.index, format_func=lambda i: names[i])
+    df = load_split(SIZES[size])
+    # Picker shows a balanced, shuffled demo pool (synthetic Faker identities only)
+    pool = pd.concat([df[df.IsMember == 1].sample(DEMO_POOL, random_state=7),
+                      df[df.IsMember == 0].sample(DEMO_POOL, random_state=7)]).sample(frac=1, random_state=7)
+    labels = {i: patient_label(r) for i, r in pool.iterrows()}
+    choice = st.selectbox("Patient (synthetic name — synthetic ID)", list(pool.index),
+                          format_func=lambda i: labels[i])
     row = df.loc[choice]
+    st.caption(f"Age {AGE_CODES[int(row.Age)]} · {'Male' if row.Sex == 1 else 'Female'} · BMI {row.BMI:g} · "
+               f"General health: {GENHLTH_CODES[int(row.GenHlth)]} · High BP: {'yes' if row.HighBP else 'no'} · "
+               f"{row.synthetic_city}")
     reveal = st.toggle("Reveal Ground Truth")
     if reveal:
-        is_m = bool(row._member)
+        is_m = bool(row.IsMember)
         html(f'<span class="badge {"red" if is_m else "green"}">Ground truth: '
              f'{"TRAINING MEMBER" if is_m else "NOT A MEMBER"}</span>')
 
@@ -242,7 +300,7 @@ with tab2:
     st.caption("25 true members + 25 non-members are queried against every model; "
                "the attacker predicts 'member' when confidence ≥ threshold.")
     if st.button("Run 50-Patient Benchmark"):
-        mem = df.loc[member_idx].sample(25, random_state=1)
+        mem = df[df.IsMember == 1].sample(25, random_state=1)
         non = df[df.IsMember == 0].sample(25, random_state=1)
         test = pd.concat([mem.assign(truth=1), non.assign(truth=0)])
         accs = {}
@@ -324,4 +382,4 @@ with tab3:
             view = view[view.model_type.isin(sel_model)]
         if sel_mode:
             view = view[view.response_mode.isin(sel_mode)]
-        st.dataframe(view, use_container_width=True, hide_index=True)
+        st.dataframe(view, width="stretch", hide_index=True)

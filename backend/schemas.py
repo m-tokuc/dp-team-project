@@ -1,21 +1,43 @@
+"""Request/response schemas. Feature order and bounds follow data/model_schema.json (CDC BRFSS 2015)."""
 from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
+# Exact model input order (must match data/model_schema.json -> feature_columns)
+FEATURE_ORDER = [
+    "HighBP", "HighChol", "CholCheck", "BMI", "Smoker", "Stroke", "HeartDiseaseorAttack",
+    "PhysActivity", "Fruits", "Veggies", "HvyAlcoholConsump", "AnyHealthcare", "NoDocbcCost",
+    "GenHlth", "MentHlth", "PhysHlth", "DiffWalk", "Sex", "Age", "Education", "Income",
+]
+
+Binary = Field(ge=0, le=1)
+
 
 class PatientFeatures(BaseModel):
-    Pregnancies: int = Field(ge=0)
-    Glucose: float = Field(ge=0)
-    BloodPressure: float = Field(ge=0)
-    SkinThickness: float = Field(ge=0)
-    Insulin: float = Field(ge=0)
-    BMI: float = Field(ge=0)
-    DiabetesPedigreeFunction: float = Field(ge=0)
-    Age: int = Field(ge=0)
+    HighBP: int = Binary
+    HighChol: int = Binary
+    CholCheck: int = Binary
+    BMI: float = Field(ge=0, le=100)
+    Smoker: int = Binary
+    Stroke: int = Binary
+    HeartDiseaseorAttack: int = Binary
+    PhysActivity: int = Binary
+    Fruits: int = Binary
+    Veggies: int = Binary
+    HvyAlcoholConsump: int = Binary
+    AnyHealthcare: int = Binary
+    NoDocbcCost: int = Binary
+    GenHlth: int = Field(ge=1, le=5)
+    MentHlth: int = Field(ge=0, le=30)
+    PhysHlth: int = Field(ge=0, le=30)
+    DiffWalk: int = Binary
+    Sex: int = Binary
+    Age: int = Field(ge=1, le=13)
+    Education: int = Field(ge=1, le=6)
+    Income: int = Field(ge=1, le=8)
 
     def to_list(self):
-        return [self.Pregnancies, self.Glucose, self.BloodPressure, self.SkinThickness,
-                self.Insulin, self.BMI, self.DiabetesPedigreeFunction, self.Age]
+        return [getattr(self, name) for name in FEATURE_ORDER]
 
 
 class PredictRequest(BaseModel):

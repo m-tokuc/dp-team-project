@@ -2,9 +2,14 @@ from pathlib import Path
 
 import joblib
 import numpy as np
+import pandas as pd
+
+from .schemas import FEATURE_ORDER
 
 MODEL_DIR = Path(__file__).resolve().parent.parent / "models"
 SIZES = ("small", "medium", "large")
+# Project clipping policy from data/model_schema.json (applied to every model variant)
+BMI_BOUNDS = (0, 100)
 
 
 class ModelManager:
@@ -17,8 +22,8 @@ class ModelManager:
         for p in sorted(self.model_dir.glob("*.joblib")):
             try:
                 self.models[p.stem] = joblib.load(p)
-            except Exception as e:  # bozuk dosya tüm servisi düşürmesin
-                print(f"[uyarı] {p.name} yüklenemedi: {e}")
+            except Exception as e:  # a broken file must not take the whole service down
+                print(f"[warning] could not load {p.name}: {e}")
         return len(self.models)
 
     def list_models(self):
@@ -33,7 +38,14 @@ class ModelManager:
         if key not in self.models:
             raise KeyError(key)
         model = self.models[key]
-        X = np.asarray([features_list], dtype=float)
+        values = list(features_list)
+        bmi_i = FEATURE_ORDER.index("BMI")
+        values[bmi_i] = min(max(values[bmi_i], BMI_BOUNDS[0]), BMI_BOUNDS[1])
+        # Models trained on a DataFrame expect named columns; plain arrays otherwise.
+        if hasattr(model, "feature_names_in_"):
+            X = pd.DataFrame([values], columns=FEATURE_ORDER)[list(model.feature_names_in_)]
+        else:
+            X = np.asarray([values], dtype=float)
         proba = model.predict_proba(X)[0]
         classes = list(model.classes_)
         p1 = float(proba[classes.index(1)]) if 1 in classes else 0.0

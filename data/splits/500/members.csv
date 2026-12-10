@@ -1,0 +1,501 @@
+﻿Diabetes_binary,HighBP,HighChol,CholCheck,BMI,Smoker,Stroke,HeartDiseaseorAttack,PhysActivity,Fruits,Veggies,HvyAlcoholConsump,AnyHealthcare,NoDocbcCost,GenHlth,MentHlth,PhysHlth,DiffWalk,Sex,Age,Education,Income,record_id,synthetic_name,synthetic_id,synthetic_city
+0,1,1,1,27,1,0,0,1,0,1,0,1,0,3,0,0,1,0,11,4,4,REC-010668,Ariel Cochran,SYN-fe0d286e-5b5e-4cbc-838f-1d0402667fd8,Hollandburgh
+1,0,1,1,29,1,0,0,1,1,1,0,1,0,2,1,0,0,0,11,5,8,REC-056703,Phyllis Wolf DVM,SYN-ef0d5287-32d4-4789-abd6-049ed6fdbf45,Cassandraburgh
+0,0,1,1,24,0,0,0,1,1,0,0,1,0,4,30,30,1,0,10,5,3,REC-003577,Kaitlyn Ibarra DDS,SYN-fedc2bcb-ebb2-4703-beb4-cc99dfbe08c5,Rushfurt
+1,1,1,1,28,1,1,0,0,0,0,0,1,0,4,0,30,1,1,8,5,3,REC-060975,Dr. Brandi Watts DVM,SYN-87a5e6bd-022c-426b-8912-4eec6f6d45d8,New Christineton
+0,0,0,1,27,0,0,0,1,1,1,0,1,0,2,0,7,0,0,2,6,3,REC-023887,Mr. Darren Ford,SYN-a829a222-9c33-4215-b69e-fb5cae46d117,Jadeport
+1,1,0,1,29,1,0,0,0,0,0,0,1,0,4,0,20,0,0,10,5,8,REC-054581,Mrs. Candice Noble DDS,SYN-3a660d7d-490f-4c62-ae35-0fb7c93c2e64,Crosbyberg
+1,1,1,1,31,0,0,0,0,1,1,0,1,0,3,0,0,0,1,10,6,7,REC-062206,Mary Mckenzie,SYN-a29bb741-7311-46bc-ad4d-8d9806606add,East Marioside
+0,0,0,1,40,0,0,0,1,1,1,0,1,0,2,0,0,0,1,2,6,3,REC-032942,Aimee Moyer DVM,SYN-f1fbb74a-9d39-4254-b858-341896eaac9c,West Antonio
+0,1,1,1,26,1,0,1,1,0,1,0,1,0,3,0,0,0,0,12,3,6,REC-017276,Louis Roy,SYN-10d84c06-611f-4d5f-942d-a7c910c3f5fa,Bethstad
+1,1,1,1,34,1,0,0,1,1,1,0,1,0,4,0,1,0,1,7,4,8,REC-043439,Dr. Javier Lester,SYN-cb90f663-df16-41b1-906b-0e5b6ad98aa6,Port Terryport
+1,1,0,1,26,1,0,1,1,1,1,0,1,0,2,0,0,0,1,12,4,5,REC-035555,Miss Vickie Shaw DVM,SYN-a13bc0e0-a55b-4899-8443-d9a72743609e,Tinaville
+0,1,0,1,28,0,0,1,1,1,1,0,1,0,1,0,0,0,1,12,6,6,REC-014747,Mr. Maurice Hardin IV,SYN-30dd219c-3ab8-4ad7-97d8-a309be4f4344,South Eric
+0,0,0,1,21,1,0,0,1,0,1,1,1,1,3,10,10,0,0,3,4,7,REC-033590,Ronald Perkins,SYN-e9d94e83-bc65-485a-880c-7a59ab59bc0d,Schultzchester
+1,0,0,1,26,1,0,0,1,1,1,0,1,0,3,0,0,0,1,8,4,8,REC-063900,Danielle Le DDS,SYN-7ad09858-59cd-4a42-a236-930b020c2e10,South Jeanette
+1,1,1,1,34,1,0,0,0,1,0,0,1,0,4,4,2,1,0,10,5,4,REC-038612,Marc Ellis IV,SYN-8693de57-5c66-40ee-ad04-4426fa270f32,Nashton
+0,0,0,1,23,0,0,0,1,1,1,0,1,0,3,4,0,0,0,1,5,1,REC-023643,Jo Lozano PhD,SYN-79e2c155-b0ad-442d-ac7b-f1f05426a79b,East Cassie
+0,0,0,1,17,0,0,0,1,1,1,0,1,0,3,2,14,1,0,6,5,4,REC-022592,Mrs. Angela Peterson DDS,SYN-05ac1de2-397f-455d-b9f8-bdf332991e84,Calebberg
+1,1,1,1,26,0,0,0,0,1,1,0,1,0,3,0,4,0,0,12,5,2,REC-048890,Nina Chambers DDS,SYN-2ef0ddee-559f-4b41-bed8-06ff7ba60f53,New Jefferyton
+1,1,0,1,23,1,0,0,1,1,1,0,1,0,1,0,0,0,0,11,5,7,REC-068380,Samuel Fuller PhD,SYN-de45eb79-ab8f-4d8f-a7dc-7e8ce0447915,New Autumn
+0,1,1,1,24,0,0,0,0,0,1,0,1,0,3,0,30,1,0,3,5,1,REC-013289,Ivan Gray PhD,SYN-5c7534a3-6fb1-49a3-a043-c8fc795d0aad,West Edgar
+1,0,1,1,29,1,0,0,0,0,0,0,1,0,1,0,0,0,1,10,6,7,REC-063488,Ms. Grace Wong,SYN-11b934c1-7186-4439-80de-ec2f5bddd4a8,South Mariabury
+1,1,1,1,32,0,0,0,1,1,1,0,1,0,3,10,0,0,1,10,6,8,REC-047383,Dr. Jaime Pittman,SYN-9fb00d61-2b49-4676-947f-9ce81ba12ee1,North Ashlee
+1,1,1,1,29,0,0,1,1,1,1,0,1,1,4,0,30,1,0,12,5,3,REC-053255,Cameron Cisneros,SYN-3662bc97-e05b-4556-a304-d23b7546e69d,West Bobby
+1,1,1,1,29,1,0,1,1,1,1,0,1,0,5,0,30,0,1,12,5,6,REC-043319,Dr. Francis Goodman,SYN-8dce3f7a-2193-4420-98e5-8661df41ec1a,Anthonyshire
+0,0,0,1,30,1,0,0,1,1,1,0,0,0,1,0,0,0,1,5,5,6,REC-005063,Jesse Mays,SYN-24d17f11-19dd-4387-ade4-debb83e8f1c6,Dominicfurt
+1,1,0,1,21,0,0,0,1,1,1,0,1,0,3,0,0,0,0,13,5,1,REC-040811,David Reilly,SYN-39eb284a-e940-4317-84e0-1ba9e93076d5,Sheliaview
+0,0,1,1,29,0,1,0,0,1,0,0,1,0,4,0,4,1,0,11,5,8,REC-016250,Ms. Monique Mckinney,SYN-44150c9c-0b31-471d-b990-be2b2bf7202c,East Robinfurt
+1,1,0,1,39,0,0,0,1,1,0,0,1,0,1,0,4,0,1,10,5,4,REC-052069,Dennis Morales V,SYN-f1d2044e-0f5e-4ab6-8d05-b006e675fd60,Zavalastad
+0,1,1,1,28,0,0,0,1,0,0,0,1,0,5,4,30,0,1,9,2,1,REC-013885,Mr. Clayton Estrada,SYN-1921a38a-8d7d-43ff-a954-b5d874dab42b,North Aliceberg
+0,0,1,1,36,0,0,0,0,1,0,0,1,0,2,5,0,0,1,5,6,7,REC-023767,Ms. Bianca Parrish DDS,SYN-799f5a6d-7e88-4c8c-a058-f4cb06c2937f,Sharitown
+0,0,0,1,24,0,0,0,1,1,1,0,1,0,1,0,0,0,1,9,6,5,REC-020659,Miss Dawn Conway PhD,SYN-ceda258f-9ead-4295-916f-405e9aa89c01,Hensleyport
+1,1,0,1,20,0,0,0,1,1,1,0,1,0,3,0,1,0,0,11,5,2,REC-065175,Dr. Albert Payne,SYN-fa259dd4-2b06-48db-a993-81405b09cbe6,South Cheyennefurt
+1,1,1,1,27,0,0,0,1,1,1,0,1,0,2,0,0,0,0,12,4,5,REC-043414,Kenneth Leon,SYN-c8e9509d-7979-4938-87c3-ea726fe25a70,Michelleborough
+0,0,0,1,20,1,0,0,1,0,1,0,1,0,2,0,0,0,1,9,4,7,REC-023017,Dr. Charles Watkins,SYN-d70731e9-63ac-420c-a07b-e3ace6d55bda,Wernerberg
+1,1,0,1,31,0,0,0,1,0,1,0,1,0,3,0,0,0,0,7,6,5,REC-037325,Melissa Zuniga DVM,SYN-e1f51f72-b2c3-4b09-a67c-ef565336d5fb,Tanyahaven
+1,1,1,1,24,1,0,1,0,0,0,0,1,0,4,3,3,1,0,9,5,4,REC-049737,Diamond Ingram,SYN-47824e45-421d-476a-b3a2-980302a66870,Port Bradley
+0,0,0,1,19,0,0,0,1,1,1,0,1,0,2,1,0,0,0,2,6,7,REC-023096,Javier Bush PhD,SYN-960ef71b-d0a4-4c2e-9fdd-b6430642ac1a,Leroyhaven
+1,1,1,1,32,1,1,0,0,0,1,0,1,0,2,0,0,0,0,11,4,6,REC-035082,Dr. Jeffrey Page Jr.,SYN-65696899-0006-465d-94ae-74995cde18c3,North Elizabethland
+1,1,1,1,44,1,0,0,1,1,1,0,1,1,5,30,30,1,1,8,5,3,REC-055547,Javier Manning DVM,SYN-bc2f5592-926b-4487-ae4b-274a739b9fb6,South Franklin
+1,1,1,1,25,1,0,1,1,1,1,0,1,0,4,2,30,1,1,11,6,7,REC-049536,Ms. Christine Mejia DDS,SYN-d1fea86a-432d-4ea2-84e8-9573188ee719,Mcleanton
+1,1,1,1,24,1,0,0,0,0,0,0,1,0,4,0,30,0,1,11,2,4,REC-041599,Nicole Calhoun,SYN-5b2e2b2d-e128-4a47-8cf9-a2db8aa670ba,West Sherylton
+0,0,1,1,19,1,0,0,1,0,1,0,1,0,1,20,2,0,0,7,5,4,REC-004896,Mindy Hamilton,SYN-d60f1aeb-67ca-4cfc-a2b8-763d78d5fa2b,Foxland
+0,1,0,1,58,0,0,0,0,1,1,0,1,0,3,3,3,0,1,10,4,6,REC-000014,Franklin Randolph,SYN-28cd2424-3564-4efd-b2f5-0969b2d5816c,Millshaven
+0,0,0,1,25,1,0,0,0,1,0,0,1,0,4,0,10,1,1,13,2,3,REC-012680,Lindsay Campbell,SYN-43d3fbec-afc3-4cff-9e92-e50f4388167f,Mcdowellside
+1,1,1,1,31,0,0,0,1,1,1,0,1,0,4,0,4,0,0,9,6,6,REC-050435,Dylan Horton II,SYN-9e64b1d9-f156-410a-bc09-ff9030f59a02,South Jose
+1,1,1,1,24,0,0,0,1,0,0,0,1,0,4,0,0,0,1,9,5,7,REC-045596,Dr. Henry Hughes,SYN-ff7c4247-80b9-49ec-9e24-8970505d5610,Phillipston
+0,0,0,1,32,0,0,0,0,1,1,0,1,0,4,20,30,0,0,12,4,3,REC-008919,Kristie Nicholson,SYN-66d7ecfe-cba1-4411-874d-8e0535acfb24,Johnathanfort
+0,1,0,1,34,1,0,0,0,1,0,0,1,0,2,0,0,0,1,11,4,7,REC-006882,Kelsey Clark DVM,SYN-4e54929d-3134-4117-8c71-d9d3c0982ef2,Lake Marcville
+1,1,1,1,39,1,1,1,0,1,1,0,1,0,4,0,0,0,1,9,6,8,REC-052234,Catherine Lucas MD,SYN-098387c0-48c3-4a4f-9fe6-8692681fb0a0,Micheleview
+1,1,0,1,36,0,0,0,0,1,0,0,1,0,4,2,10,1,0,9,3,2,REC-047204,Omar Hernandez IV,SYN-30ee0716-2418-48c3-bd16-e9f5713f7bbc,New Mark
+0,1,1,1,22,0,0,0,1,0,1,0,1,1,4,30,0,1,0,9,5,1,REC-010985,Melissa Farrell DVM,SYN-ef18dfb0-e380-4b77-95b4-9d20562de359,New Thomas
+1,1,1,1,35,0,0,0,1,0,1,0,1,0,3,0,0,0,1,9,3,7,REC-052489,Theresa Larsen,SYN-b03ba0c0-38e5-4b1a-b3d5-4a20018c860f,New Carlosstad
+1,0,0,1,24,0,0,0,1,0,0,0,1,0,3,0,1,0,0,10,5,7,REC-047123,Misty Fitzgerald PhD,SYN-d1fcafbb-156f-46db-8328-98e43b3005ee,Paulaland
+0,0,0,1,24,0,0,0,1,1,0,0,1,0,1,0,0,0,1,13,6,8,REC-002326,Miss Kaylee Lewis,SYN-a8861fc1-cac3-4ada-b833-3bd76b6d2004,Port Marissa
+0,0,0,1,21,0,0,0,1,1,1,1,1,0,1,0,0,0,0,6,5,8,REC-014955,Lance Ellis Jr.,SYN-74482129-adcd-4a2e-856b-2b19492a81d5,North Tony
+1,1,0,1,35,1,0,0,1,0,1,0,1,0,4,0,15,0,1,9,6,8,REC-040793,Mr. Patrick Moon Jr.,SYN-507dae17-6854-45bb-bd78-5adbf649190d,West Guychester
+0,0,0,1,20,0,0,0,1,1,1,0,1,0,2,0,0,0,0,3,6,8,REC-010382,Tyler Oconnell Jr.,SYN-fb3d6a92-f837-4e81-a21a-1f97391f79e4,East Benjamin
+0,1,0,1,26,0,0,0,1,1,1,0,1,0,2,0,0,0,1,12,6,6,REC-025616,Evan Holt,SYN-f6c3d025-8d6b-4750-b56d-cf29727f9faf,Zimmermanburgh
+0,0,0,1,33,0,0,0,1,1,1,0,1,0,2,0,0,0,0,3,5,7,REC-014883,Dr. Erika Hughes DDS,SYN-92e7f746-f526-4f35-a882-58b4c774e6bd,South Hannahfurt
+1,1,1,1,34,1,0,0,1,0,0,0,1,0,3,0,0,0,0,10,5,5,REC-044826,Dr. Anne Townsend DDS,SYN-330ad04a-da4b-4fb2-8c70-ebe0ec381b83,Malikland
+1,0,0,1,40,1,0,0,0,0,1,0,1,0,4,0,4,1,0,9,6,6,REC-064927,Jermaine Cherry,SYN-1ecc0ee8-6428-4789-a979-657553f6b03c,New Sandy
+1,1,0,1,27,1,0,0,1,1,1,0,1,0,3,2,3,1,0,13,5,7,REC-043753,Miss Suzanne Bruce MD,SYN-924bdf6b-fea2-44ca-aa5a-a8a4c0b406ed,Lake Kathrynfort
+1,1,1,1,27,1,1,1,0,0,1,1,1,0,4,0,25,1,1,10,4,5,REC-042381,Dr. Virginia Carlson DVM,SYN-9b589404-0271-4422-adf7-82a04c05f1d1,West Colton
+0,0,0,1,34,0,0,0,1,1,1,0,1,0,3,0,0,0,1,8,5,8,REC-015870,Mr. Darius Ryan,SYN-6cef5d79-16f9-4b96-b759-304388d16fd6,Lake Mckenzieport
+0,1,0,1,30,0,0,0,1,0,1,0,1,0,3,7,3,0,0,6,4,8,REC-033544,Jeff Chan DDS,SYN-7dbd8c96-578a-42a0-befa-efccb71a6b1f,East Maxwellside
+1,1,1,1,25,1,0,0,0,0,1,0,1,0,2,0,0,1,0,9,4,2,REC-036063,Kyle Esparza,SYN-f22f1d1a-a733-4d03-b11f-ed8ec7c8c03f,Mccoychester
+1,0,1,1,31,0,0,0,1,1,1,0,1,0,2,0,14,0,1,8,6,8,REC-062947,Dr. Sabrina Rosales DVM,SYN-d221d80a-51ec-40fb-9eb3-df5987e38f5b,New Dylan
+1,0,1,1,38,0,0,0,1,1,0,0,1,0,5,0,3,1,0,8,4,1,REC-036551,Mr. Alexander Booth III,SYN-a2167a93-4473-49ff-9cce-56806788184c,Port Teresaview
+1,1,0,1,33,0,0,0,1,0,1,0,1,0,2,0,0,0,1,6,6,7,REC-044207,Ms. Crystal Carr DDS,SYN-ffd53cbd-2b3f-4b36-ba1e-41580466e528,Melanieborough
+0,0,0,1,42,1,0,0,0,0,0,0,1,0,3,0,0,0,0,9,5,4,REC-008583,Theodore Davies III,SYN-8d9094b3-4be0-4010-a96b-c4e1ab5a2737,Mathewborough
+0,1,0,1,25,0,0,0,1,1,1,0,1,0,2,0,30,0,0,12,4,3,REC-005025,Brooke Carr DDS,SYN-208ed730-411b-4268-b27f-925ed33f61f9,Paulton
+0,0,0,1,28,1,0,0,1,1,1,0,1,0,2,0,0,0,1,6,5,8,REC-028391,Kirk Barnes IV,SYN-bf36c4dd-0307-458f-8649-39da97b94fe8,Garrettbury
+1,1,0,1,39,1,1,0,1,0,0,0,1,0,4,2,0,1,1,13,6,6,REC-035895,Mrs. Diamond Page PhD,SYN-30ae7765-edf5-4f36-90d0-70fb6900f4ef,Pettyland
+1,0,0,1,22,0,0,0,1,1,1,0,1,0,1,1,0,0,1,6,6,8,REC-048313,Dr. Earl Carey,SYN-42a0a5b8-9dc3-48f3-8436-4b4bbb663d1c,West Emily
+1,1,1,1,50,0,0,0,1,1,1,0,1,0,3,30,30,1,0,7,4,2,REC-067511,Ricky Trujillo DVM,SYN-30ebf92e-e625-48ba-b435-19fb279e07ff,Carolberg
+0,0,0,1,25,1,0,0,1,0,1,0,0,0,3,0,1,1,0,9,4,5,REC-027295,Ms. Holly Olsen MD,SYN-07129e76-2b3e-4fd8-bfdd-6c6272981ddd,Heidiville
+1,1,1,1,33,0,0,0,0,1,0,0,1,0,2,0,0,1,1,10,4,8,REC-053745,Mr. Travis Matthews DVM,SYN-90167b0c-a266-4b6c-9d46-6af18c375918,Isaiahville
+1,1,0,1,32,1,0,1,0,0,0,0,1,0,3,5,0,0,1,9,4,5,REC-045419,Sheena Humphrey,SYN-bec8b9c1-c63a-4a68-a8bc-a110cf41e724,North Kim
+1,0,1,1,39,0,0,0,0,0,1,0,1,0,5,7,5,1,0,2,4,3,REC-053338,Thomas Ritter,SYN-bc4b024a-39e3-4993-a739-59b34ad0923b,Port Prestonside
+1,1,1,1,44,0,1,1,1,0,1,0,1,1,5,30,30,0,0,8,4,2,REC-044227,Dr. Becky Hess DDS,SYN-92e1b3ad-7afc-4408-9cfa-aed3c4ce4014,Levineview
+0,0,1,0,27,0,0,0,0,1,1,0,1,0,2,0,0,0,1,10,4,8,REC-023162,Miss Sharon Lambert,SYN-4af62e9c-4960-427e-81d2-7f6997043ff7,Hartmanfort
+1,1,1,1,34,0,0,0,0,1,0,0,1,0,3,0,2,0,0,11,4,4,REC-046077,Mrs. Robin Franco PhD,SYN-c575cd9d-f5ad-4bc9-b7a9-6969656358e8,Ronaldshire
+1,1,1,1,27,1,0,1,1,1,1,0,1,0,3,25,2,0,1,9,5,8,REC-038302,Diana Bailey,SYN-73e5a78d-1303-4fb1-b325-23ef55c859cb,South Joannaborough
+1,1,0,1,20,1,0,0,1,1,1,0,1,0,3,2,0,0,0,13,6,8,REC-059513,Jenna English,SYN-4870ac79-cafc-4f9b-8881-01e9c91c34ba,East Beckystad
+1,1,1,1,36,1,0,0,1,1,1,0,1,0,3,30,6,1,0,10,4,3,REC-040397,Dr. Gabriel White MD,SYN-ad5b4075-4da8-45db-8bf0-42cf94f71148,Lake Gregoryview
+1,0,1,1,22,0,0,0,1,1,1,0,1,0,4,0,0,0,0,10,5,3,REC-036648,Mrs. Selena Wall DVM,SYN-27c65d81-8dc6-4935-8e1e-8932a8a35ee6,East Edwinmouth
+0,0,0,1,32,0,0,0,1,1,1,0,1,0,1,0,0,0,0,5,4,4,REC-008270,Tanner Alvarado,SYN-f8b94ad3-9454-4b40-8620-7fc2b36cbdbf,West Ralphton
+0,0,0,1,23,0,0,0,1,1,1,0,1,0,1,0,0,0,0,4,6,7,REC-026330,Mr. Wesley Bernard DDS,SYN-b62d7b5d-22d2-453e-88df-6afa6cefb2cc,North Hollyport
+0,0,1,1,25,1,0,0,1,0,0,0,1,0,2,0,0,0,0,12,5,4,REC-023671,Norma Dalton,SYN-c4f6cd4d-38e4-4235-be3e-f118ef9dc80c,Deannaland
+0,1,1,1,31,0,0,0,0,0,1,0,1,0,2,0,30,1,0,13,4,4,REC-006385,Miss Marisa Knapp,SYN-772f0bd4-dce4-4187-b423-2675126096b1,Brandiside
+1,1,1,1,30,0,0,0,0,1,1,0,1,0,3,0,30,1,1,10,6,8,REC-053036,Mr. Tommy Herman DDS,SYN-2479ffe2-8afd-48e9-a4d5-78bedb41bd45,Nicholasfurt
+0,1,0,1,24,1,0,0,1,1,1,0,1,0,2,4,1,0,1,8,6,7,REC-005732,Cassidy Jefferson,SYN-c30b6583-7114-42f3-94c2-d5f5844ea936,Webbberg
+0,0,0,0,20,1,0,0,1,1,1,0,0,0,2,0,5,0,0,4,4,7,REC-016056,Dr. Neil Chaney DVM,SYN-9dc85935-b4d1-4296-9d23-048cb70e56a1,Drakeside
+1,0,1,1,39,0,0,0,1,0,0,0,1,0,2,0,0,0,1,8,6,7,REC-049949,Lydia Simmons DDS,SYN-677e54ca-6c52-40a0-97b0-eb9c4a6a3596,Port Tommy
+0,1,1,1,27,1,1,0,0,0,1,0,1,0,3,0,0,0,1,11,5,8,REC-027830,Ebony Velez,SYN-ce0bd5c1-c8eb-41ba-b833-a75186694111,New Claudiaside
+1,1,1,1,25,1,0,0,1,0,1,0,1,0,2,0,0,0,0,11,5,7,REC-050245,Dr. Gregg Vaughn,SYN-4de6eec7-50e6-40c1-9146-75b553773a99,Lake Oliviahaven
+0,0,0,0,21,1,0,0,1,0,1,0,1,1,2,0,0,0,0,9,4,3,REC-017257,Kurt Knight Jr.,SYN-82043a61-bda2-460b-8f64-14d04c64cf49,Lake Daltonport
+1,0,0,1,31,1,0,0,0,0,0,1,1,0,4,30,10,1,0,4,5,6,REC-045970,Mr. Joshua Mccullough,SYN-d1afbb1d-4e38-4e20-8955-144eb296f5f0,Kristytown
+1,1,1,1,46,0,0,0,0,0,1,0,1,1,4,0,10,0,0,7,6,3,REC-065762,Gail Schultz DDS,SYN-4435a7b6-7c0d-45f1-9a61-3312d7de6bde,New Karlahaven
+1,1,1,1,36,0,1,1,1,1,0,0,1,0,4,5,13,1,1,8,3,2,REC-046623,Mr. Miguel Cross Jr.,SYN-21af7cc3-b3e4-4cd0-8dcf-c040065995a5,Rayland
+1,1,1,1,33,0,0,1,1,1,1,0,1,0,5,3,0,1,0,11,5,7,REC-064259,Mrs. Melody Jenkins,SYN-b9b2a782-b72e-4ebc-8a17-bf457ce40722,Chambersborough
+0,1,1,1,32,0,0,0,0,0,0,0,1,0,3,0,3,0,0,8,6,7,REC-021601,Mr. Don Mayo III,SYN-b1644814-e8d6-4207-b9e0-7ce754cfcca0,Beasleystad
+0,0,1,1,29,0,0,0,1,1,0,0,0,1,3,0,0,0,1,9,4,3,REC-027483,Ms. Joan Hooper,SYN-f548c35a-247a-494c-bda8-77f13c69c6e0,Port Alan
+1,1,1,1,28,1,0,0,1,1,1,0,1,0,4,0,0,0,1,10,5,7,REC-058728,Sergio Webster V,SYN-9d050258-b697-47e6-a875-cf4fb871d5bd,Jacobville
+0,0,1,0,24,0,0,0,1,0,1,0,1,0,3,0,0,0,0,11,3,5,REC-009233,Traci Blackwell,SYN-0e7719cb-9d53-4fae-a971-fadf8fa03733,South Shirleyberg
+0,0,0,0,31,0,0,0,1,1,0,0,1,0,1,0,0,0,0,11,5,4,REC-007519,Linda Obrien MD,SYN-8d564f26-208f-495c-9cca-3ab40c50869a,North Sharishire
+1,1,1,1,30,0,0,0,1,1,1,0,1,0,3,0,1,1,0,11,5,7,REC-043163,Mrs. Meagan Porter,SYN-eb4ef150-fec7-4bad-8c95-11a086c18771,Lutzland
+1,1,1,1,36,1,0,0,1,1,1,0,1,0,4,0,0,1,1,10,4,5,REC-058595,Dr. Harry Bishop,SYN-9d3689c9-c64b-4128-8c7e-a1bdc49c57a5,West Judyfurt
+1,0,0,1,28,0,0,0,1,0,1,0,1,0,2,2,1,0,1,13,6,8,REC-035500,Johnathan Foley,SYN-0fb8ba77-02b1-4d56-a3df-2da2f8ae2a4f,Meadowsfort
+1,0,0,1,32,1,0,0,1,1,1,0,1,0,3,4,0,0,1,10,5,6,REC-049937,James Alvarez,SYN-1c614366-9bab-43f9-bc79-2d26dd2b5b64,New Collinside
+0,0,0,1,23,0,0,0,1,1,1,0,1,0,1,0,0,0,0,8,5,8,REC-012350,Dr. Ross Morse,SYN-e52c2dc3-1b42-40dc-80e0-27079204aa5d,North Isabella
+1,1,1,1,36,1,0,0,1,1,0,0,1,0,4,0,0,1,1,7,4,2,REC-034211,Mackenzie Ashley,SYN-449f6f0c-6093-410c-838f-987196f82ac7,Orozcoport
+0,0,0,1,37,0,0,1,1,1,1,0,1,1,5,5,15,1,0,6,4,2,REC-009466,Shane Henson,SYN-9bd729c6-f153-45d0-8976-6bf285d04f91,South Stephenberg
+1,1,1,1,32,0,0,0,0,1,0,0,1,0,3,30,30,1,0,6,4,4,REC-061366,Dr. Kara Mccormick,SYN-b505b045-0a9e-4834-9300-2a3f9c178f01,New Bridgetland
+0,0,0,1,29,0,0,0,1,1,1,0,1,0,1,0,0,0,1,7,6,8,REC-030807,Dr. Edward Schwartz PhD,SYN-63fbd57d-1668-4841-b3c4-b76683b3141e,Haydenmouth
+0,1,1,1,27,0,0,0,1,1,1,0,1,0,4,2,5,0,1,8,5,7,REC-010290,Mrs. Karla Cisneros PhD,SYN-3d85722d-86ee-4e10-a43e-380e199ba8bf,Cassidyport
+0,1,1,1,40,0,0,0,0,1,1,0,1,0,4,0,0,1,0,13,4,6,REC-006198,Ms. Dorothy Dickson,SYN-b1c792fa-9f71-47e3-be07-e3f47aaa42db,Janicefort
+1,1,1,1,27,0,0,0,0,1,1,0,1,0,2,10,0,0,0,9,6,7,REC-066815,Kristina Butler,SYN-7d2509ed-fb8b-4d4c-9590-74c3bc9f0aa4,East Danaton
+1,1,1,1,42,0,1,1,0,0,0,0,1,1,5,30,30,1,0,10,4,1,REC-036229,Chloe Riddle DVM,SYN-0e2df5bb-db8a-4839-a20a-686b1576d25e,East Sandra
+0,0,0,1,28,0,0,0,0,1,1,0,1,0,1,0,0,0,0,9,5,8,REC-016599,Dr. Dylan Kaiser III,SYN-07f779a5-b9c4-4288-97e7-6df373cebe05,Tashabury
+1,1,1,1,33,0,0,0,0,1,1,0,1,0,4,0,5,1,0,11,4,5,REC-059799,Alec Moss DVM,SYN-828a3f4f-1ef1-4d39-adad-8ca3dfab002d,Devinton
+0,1,0,1,26,1,0,0,1,0,1,0,1,0,3,0,0,0,0,8,4,3,REC-029339,Kristen Middleton PhD,SYN-2b255416-ecf9-4f39-9631-d87b57e39b93,Simmonsshire
+0,1,0,1,27,1,0,0,1,1,1,0,1,0,3,0,0,0,0,6,5,8,REC-007306,Jermaine Oconnell,SYN-fe748c17-41a0-49e8-a2a1-a80f784122c3,North Geoffreyfort
+0,0,0,1,26,1,0,1,1,0,1,0,1,0,1,0,3,0,1,12,5,7,REC-004883,Mrs. Diane Roach DVM,SYN-c88abc13-a560-4830-b976-023f8e6d0067,Ricardomouth
+0,0,0,1,27,1,0,0,1,0,1,0,1,0,2,0,0,0,1,10,5,6,REC-011312,Kristen Price,SYN-cc457b4e-448f-45a2-8305-0eba3bf59f3c,East Heathermouth
+1,1,1,1,34,1,0,1,1,1,0,0,1,0,2,0,0,0,1,10,6,8,REC-059557,Alexandra Spencer MD,SYN-f2222af5-f007-4541-a435-407af721e970,Wagnerton
+0,1,1,1,23,0,0,0,1,0,0,0,1,0,3,1,0,0,1,10,6,5,REC-014331,Dr. Troy Stout MD,SYN-326d4403-9a41-4618-8e1f-e8e025a4ee32,Toddville
+1,0,1,1,27,0,0,0,1,1,1,0,1,0,4,0,0,0,0,7,5,6,REC-036957,Dr. Priscilla Mason,SYN-3b37bb8d-8eb7-436f-b03b-2c5106fd1e1c,Lake Nicoleshire
+1,1,0,1,28,1,0,0,1,1,1,0,1,0,4,0,30,1,1,9,5,3,REC-059752,Parker Stephens II,SYN-75a14658-4b74-4502-a510-1fd12fd30d48,New Kaitlinview
+0,0,0,1,22,1,0,0,0,0,0,0,1,0,3,0,0,0,0,9,4,5,REC-031701,Taylor Huerta III,SYN-ecc3591c-a14d-4ae6-9a0e-4281c5c4873a,East Eileen
+0,0,0,1,23,1,0,0,1,0,1,0,1,0,1,2,0,0,0,10,6,7,REC-022520,Kendra Goodwin,SYN-297529eb-bb1c-40bb-b6c4-f5bf5e1502d8,West Lindsay
+1,1,1,1,33,0,0,0,1,1,1,0,1,0,3,0,0,0,0,9,5,8,REC-055280,Sheena Baxter,SYN-7008eb99-3541-4679-bae7-93b65c9ec0a4,Owenstown
+1,1,1,1,33,0,0,0,1,1,0,0,0,0,4,2,0,0,1,8,4,8,REC-062727,Earl Neal,SYN-23d4258c-0d89-4ffd-bada-4ec964ce43a7,Hectorburgh
+1,1,0,1,33,1,0,0,0,0,0,0,1,0,4,0,0,1,1,8,5,5,REC-053231,Kurt Hammond III,SYN-e758fa7c-2666-4f8e-8018-dc669f9cea8b,North Loribury
+0,1,1,1,28,0,0,0,1,0,1,0,1,0,3,0,0,0,1,10,6,8,REC-014025,Mrs. Joanne Martinez DDS,SYN-60b6fd11-de4c-49aa-b124-ef1e8c737066,Taylorbury
+1,1,1,1,34,0,0,0,0,1,1,0,1,0,3,5,14,1,0,10,5,6,REC-063510,Mr. Jim Oneal,SYN-cef7923f-4f9f-44fb-a01c-5fa36c072384,Suefurt
+0,0,1,1,22,1,0,0,1,1,1,0,1,0,2,0,2,0,0,12,6,8,REC-017995,Ms. Wendy White DDS,SYN-bea2ae2d-3535-4a3a-9a13-5a2ac15bc070,North Tricia
+1,1,1,1,38,0,0,0,1,1,1,0,1,0,4,0,0,0,1,10,5,7,REC-057179,Ms. Claire Cooper,SYN-859aac52-16d6-477e-b6b0-da8a4e4f60f9,North Perry
+1,1,1,1,36,1,0,0,1,1,1,0,1,0,5,5,20,1,0,8,4,7,REC-047315,Jerome Bautista IV,SYN-7ed1dbc3-f788-4345-a1ae-6cd8bb83b95c,Johnathanmouth
+1,0,0,1,23,1,0,0,1,1,0,0,1,0,3,0,2,0,0,4,6,8,REC-054501,Mr. Joe Fischer IV,SYN-05cfb579-b4ce-4c02-bba8-99d0e72c2212,West Brandi
+1,1,1,1,31,1,0,1,1,1,1,0,1,0,3,0,0,0,1,10,4,6,REC-059259,Ms. Candace Holland DVM,SYN-66e1112d-a051-4159-b3e5-62929ff48113,Angelfort
+1,0,0,1,39,0,0,0,1,0,1,0,1,0,4,0,0,0,0,5,5,5,REC-044922,Mr. Jay Shelton,SYN-ad88f192-3d27-4808-9c5f-a5ca7d01d136,New Alexandra
+0,0,0,0,24,0,0,0,0,0,0,0,0,0,4,0,0,0,0,5,2,4,REC-004044,Dr. Juan Mccormick Jr.,SYN-00f4b01c-65a7-4ee2-a9c9-b7fcc1f00250,New Allisonfurt
+1,1,1,1,30,1,0,1,1,0,1,0,1,0,4,30,30,1,1,8,6,5,REC-050081,Shelley Carroll MD,SYN-2016f04d-5833-4fc3-9e65-1fcd310220ae,North Mikefurt
+0,1,0,1,28,1,0,0,0,1,1,0,1,0,2,15,0,0,1,10,4,7,REC-022210,Howard Meadows DVM,SYN-220db2ca-beaf-4ad0-8aed-427cc5b121e8,West Jamieville
+1,1,0,1,41,0,0,0,1,0,0,0,1,1,3,0,0,1,0,8,3,3,REC-044315,Mrs. Heidi Ballard,SYN-fbdc7073-ace5-47f7-b3cd-12cb2e8b5b4d,Rachelbury
+0,0,0,0,24,1,0,0,1,0,1,0,1,0,1,0,0,0,0,9,4,3,REC-004185,Miss Charlotte Schultz MD,SYN-a12e7752-fb59-4e3f-856b-5e3e1cced664,South Carla
+0,0,1,1,21,1,0,0,1,0,0,0,1,1,2,30,2,0,0,7,6,5,REC-005755,Mr. Jesus Mcbride V,SYN-6d089e23-950d-4f68-aa25-8062b5e19cb0,Hollowayburgh
+0,1,0,1,32,0,0,0,1,0,1,0,1,0,3,0,0,0,1,8,6,8,REC-010833,Dr. Bill Arroyo,SYN-8a9f41f9-7805-4d93-a87c-22d51d40939f,Gilbertfurt
+0,1,1,1,27,1,0,0,1,1,1,0,0,0,3,10,30,0,0,7,5,6,REC-033227,Jared Kim V,SYN-b671ed73-3af2-4ac6-b4fe-ec531cee6b52,North Molly
+0,0,0,1,32,1,0,0,0,0,1,0,1,0,3,0,1,0,1,1,5,6,REC-012197,Mr. Jeffery Poole,SYN-94e975ef-f416-4241-afda-abf821d143d0,Englishhaven
+0,1,1,1,28,1,0,0,0,0,0,0,1,0,3,0,0,0,0,11,6,3,REC-001381,Dawn Carson DVM,SYN-3f4971ff-b6c4-4070-ab8c-baa374c19906,Mannchester
+1,1,1,1,35,0,0,0,0,1,1,0,1,0,3,0,0,0,0,9,6,8,REC-054446,Taylor Galvan,SYN-d241461a-09d4-46b8-a5b1-7ab68a05512c,Peterstown
+0,0,0,1,26,0,0,0,1,0,0,0,1,0,2,4,0,0,0,10,4,4,REC-002600,Jennifer Rubio MD,SYN-bd9fc28c-a533-44b5-aa02-649ea218885e,Mcdowellland
+0,0,0,1,24,1,0,0,1,1,1,0,1,0,2,0,15,0,1,11,6,7,REC-001750,Dr. Kristy Medina PhD,SYN-9a05003b-194e-4996-a1dd-5638610137b5,Daletown
+0,1,1,1,27,1,0,0,1,0,1,0,1,0,2,10,0,0,0,9,6,2,REC-008892,Miss Kelsey Wyatt,SYN-d926387c-53ea-4dc0-9636-0703e824ea5d,Erinborough
+0,0,1,1,22,1,0,0,1,1,1,0,1,1,3,7,0,0,1,2,5,1,REC-000477,Mr. Jay Adkins,SYN-ae60bc3d-a32e-4280-a28d-486d3534bcfd,Troymouth
+0,1,0,1,27,1,0,0,1,1,0,0,1,0,3,1,4,0,1,10,6,6,REC-001105,Christine Alvarado,SYN-f7d53a38-8c42-4b67-8df0-b8dc55afa482,South Latasha
+0,0,0,1,26,1,0,0,1,1,1,1,1,0,2,0,0,0,1,6,4,8,REC-030284,Richard David,SYN-35a318aa-d09c-4198-984a-3131d3b3387d,Jaimeberg
+0,0,0,1,21,0,0,0,0,0,0,0,1,0,2,5,0,0,0,1,5,3,REC-006522,Gabriel Padilla IV,SYN-2107ec89-fb11-465f-bdea-5b52108cd60f,Manuelmouth
+1,1,1,1,38,0,0,0,0,1,1,0,1,0,2,0,0,0,0,7,5,8,REC-068221,Ms. Cristina Riddle MD,SYN-dbb20c02-8396-4579-bd12-a2523fd1820c,Port Sheriview
+1,0,0,1,28,1,0,0,0,1,1,0,1,0,5,30,30,1,1,12,6,5,REC-055234,Jenny Armstrong,SYN-5b3352a0-77af-4fd4-8d29-f0e7cbd6d0f9,North Sergioshire
+0,0,0,1,23,0,0,0,1,1,1,0,1,0,2,0,0,0,0,11,6,8,REC-018656,Mrs. Priscilla Barajas,SYN-238cfb07-4ae4-4a78-a673-bfc727cb514e,East Amberchester
+1,1,1,1,35,0,0,0,1,1,1,0,1,1,4,0,5,1,0,9,6,1,REC-066652,Mrs. Angie Pineda DDS,SYN-e4162db5-986d-469a-acec-086b49578ff0,Callahanshire
+0,0,0,1,22,0,0,0,1,1,1,0,1,0,3,25,5,0,1,2,6,8,REC-017871,Ms. Connie Steele,SYN-01c3572d-513c-427e-ac91-b12a695180ea,Ramseyton
+0,0,0,1,24,1,0,0,1,0,1,0,1,0,1,0,1,0,1,2,6,7,REC-011255,Hayley Baldwin MD,SYN-e4340d70-3d49-4e43-a51c-4708ac720d99,Sextonberg
+1,1,0,1,20,0,0,0,0,0,0,0,1,0,3,0,10,1,1,11,5,5,REC-048205,Colleen Trujillo,SYN-918eee9c-0cba-4e25-ab0e-9a4c0fff44d1,West Shannonfort
+0,0,0,1,27,1,1,0,1,1,1,1,1,0,3,0,0,0,0,13,5,5,REC-018096,Mr. Albert Fletcher,SYN-a6c9c464-7831-4803-9392-96db341c9845,East Gregg
+1,1,0,1,30,1,0,0,0,1,1,0,1,0,2,0,0,1,0,13,4,5,REC-045845,Dr. Briana Zavala DDS,SYN-5f106954-ccef-46ea-85f2-a8370d389b5a,West Vernonville
+1,1,1,1,34,0,0,1,0,1,1,0,1,0,3,0,0,0,1,9,6,7,REC-066619,Chad Holland MD,SYN-a6820aef-df03-480c-ad13-d5d8cc86a3cf,East Henry
+0,0,0,1,31,1,0,0,1,0,0,1,1,0,1,0,0,0,1,8,4,7,REC-032680,Dr. Erica Hensley DVM,SYN-4ddfa9ef-1bc3-40ad-be21-0d2d44a39511,Lake Levi
+0,1,1,1,34,1,0,0,0,0,1,0,1,0,3,0,7,0,1,9,4,8,REC-013554,Victor Flores,SYN-9a181602-48ba-4e31-ab38-b72e582c20ea,Brayhaven
+0,0,0,1,19,0,0,0,1,1,1,0,1,0,1,4,0,0,0,2,6,6,REC-009100,Dr. Krista Riddle,SYN-151c40ad-1930-4187-b9d7-2bcd7a234bb0,Farrellmouth
+0,0,1,1,21,1,0,0,0,0,1,0,1,0,2,0,8,0,0,8,5,8,REC-026895,Daisy Donaldson,SYN-dbb4ff44-b49a-4e8f-a840-256e1a4684b6,Valdezborough
+1,1,0,1,39,1,0,0,1,1,0,0,1,0,3,0,3,0,0,10,3,1,REC-065220,Diana Archer MD,SYN-fa3b5d6f-b12b-4671-8ee6-6e69d6014d9f,Alexandraton
+1,0,0,1,38,0,0,0,0,1,1,0,1,0,2,0,1,1,0,11,6,1,REC-059278,Wyatt Mahoney,SYN-d37b19ed-3816-46e0-8eab-a2770b3b9437,Dominiqueberg
+0,0,0,1,36,1,0,0,1,0,1,0,1,0,3,0,2,0,1,6,5,8,REC-027039,Courtney Horne,SYN-15fc9569-0d60-4bb1-9f35-125c6a8a09a3,Changport
+0,1,1,1,30,1,0,0,1,1,0,0,1,0,4,0,20,1,1,10,4,6,REC-018162,Mrs. Christine Ramos,SYN-6e40b10c-b4bc-4611-9387-489170803d00,Port Marvin
+1,1,1,1,31,1,0,0,0,0,1,0,1,0,2,0,0,0,1,12,6,8,REC-050618,Ruth Shaw,SYN-91b8ee83-3260-4692-8944-63dcc92570fe,North Duaneview
+0,1,0,1,32,0,0,0,1,0,1,0,1,0,2,0,0,0,1,8,5,8,REC-011263,Dr. Carla Burnett,SYN-55792e40-3c67-47dd-b0bf-93b650449a70,Joshuaview
+0,0,0,1,25,0,0,0,1,0,1,0,1,0,1,0,0,0,0,6,6,8,REC-001580,Crystal Bullock DVM,SYN-252e690c-e1cd-4a2d-8282-440386c183cb,Marieville
+0,0,0,1,27,0,0,0,1,1,1,0,1,0,1,0,2,0,1,2,5,8,REC-024858,Dr. Kelly Swanson,SYN-e83ef499-b281-4f96-a556-b14560fb3117,Maxwellchester
+0,1,0,0,29,1,0,0,1,0,1,0,1,0,4,3,15,0,0,10,5,4,REC-033743,Dr. Alvin Arellano,SYN-f0b79ab0-8a4c-42f4-b5b2-2e899045eb77,East Katrinaview
+1,1,1,1,31,0,0,1,0,0,1,0,1,0,2,2,0,1,0,11,2,4,REC-042150,Dr. Catherine Levine,SYN-7ecdd6cc-f948-41d4-9f38-bd285020fa56,New Vanessamouth
+0,0,1,1,25,1,0,1,0,1,1,0,1,0,3,0,0,1,0,13,4,5,REC-033239,Ethan Reed V,SYN-c5b6510a-3cef-45bd-b792-24037bc55e48,West Rogerview
+1,1,1,1,37,0,0,0,0,0,0,0,1,0,3,2,14,0,0,10,5,6,REC-055580,Mia Anderson MD,SYN-fc6a09e2-6595-476e-8c03-c58e46a1bd73,Jonathanmouth
+1,1,0,1,34,1,0,0,1,0,1,0,1,0,4,0,10,1,1,9,5,3,REC-041488,Dale Glenn IV,SYN-d47f3117-d9cf-4950-aa25-7bbc41724ef1,Rickyfurt
+1,0,0,1,23,0,0,0,0,0,1,0,0,0,4,0,0,0,1,7,4,1,REC-060687,Dana Robles MD,SYN-dcff1ba9-2925-463c-b8e0-6e597fc64623,Melodyport
+0,0,0,1,29,1,0,0,0,0,0,0,1,0,3,0,0,0,0,7,5,6,REC-033787,Dr. Jermaine Wells,SYN-d1565fea-58de-4f07-9da4-980c4e135bdc,Ariasland
+0,0,0,1,30,0,0,0,1,1,1,0,1,0,2,0,0,1,0,9,5,6,REC-024957,Morgan Mcclain DVM,SYN-173b13c2-5663-4c7d-bf9c-52d80036659f,Kayleefort
+1,1,0,1,29,0,0,0,1,1,1,0,1,0,3,0,0,0,0,3,5,6,REC-053018,Alisha Schwartz PhD,SYN-fcc5b7f7-26ed-4da8-9153-ef1f03b399c8,West Kara
+1,1,0,1,30,1,0,1,0,0,0,0,1,0,3,0,6,1,1,12,6,7,REC-042099,Dr. Adam Mcfarland V,SYN-e5b23a47-0985-402a-bd5a-44b370b3294a,Port Carolineview
+1,0,0,1,39,1,0,0,1,1,1,0,1,0,3,0,0,1,1,12,6,6,REC-067951,Jacqueline Hansen DDS,SYN-9baa195c-953e-4b29-94ba-7992fe022af4,Reeseview
+1,0,1,1,40,0,0,0,0,0,0,0,1,0,3,0,0,0,0,10,6,5,REC-045771,Brianna Fuller,SYN-867163ba-9e25-42ce-85a7-3585177696fd,Cortezview
+0,0,0,1,40,0,0,0,1,1,1,0,1,0,3,0,0,0,0,6,5,3,REC-017358,Betty Good DVM,SYN-d74fb707-e7e4-4789-9d81-c3b49a388486,Calvinmouth
+0,1,1,1,27,1,0,0,1,0,1,0,1,0,2,0,2,0,0,8,6,8,REC-006738,Dr. Tasha Waters,SYN-0de68eee-183f-421b-b91f-cffda585a8cb,Ramosville
+0,1,1,1,29,0,0,0,1,1,1,0,1,0,4,4,7,1,0,9,2,4,REC-028939,Ms. Debra Forbes DVM,SYN-2311a5ee-9c52-4062-82ca-1321558af88a,Jorgeside
+0,0,1,1,31,1,0,0,1,0,1,1,1,0,2,0,0,0,0,3,6,7,REC-028334,Dr. Laurie Benitez,SYN-a65c5cec-fab4-45b1-8f56-fddcc9d6afa5,Carolineville
+1,1,1,1,46,1,0,1,0,1,1,0,1,0,4,0,30,1,1,12,4,7,REC-045137,Brittany Schneider PhD,SYN-9771aad9-f2d2-416d-a119-a5b938be6e22,Francesstad
+1,1,1,1,31,0,0,0,1,0,0,0,1,1,4,30,30,0,0,10,5,4,REC-047708,Dr. Andres Potts,SYN-4ba9a9a4-e022-4c6e-bc10-3f0f843c9eeb,Rojasville
+1,1,1,1,21,1,1,1,0,0,0,0,1,0,4,0,15,1,1,9,3,1,REC-067072,Dana Rivas DDS,SYN-da8eaf07-5a5c-4901-98a7-6cc8957d6d00,Port Mason
+0,1,0,1,32,0,0,0,1,0,1,0,0,0,1,1,0,0,1,8,4,1,REC-021496,Mrs. Emily Moody,SYN-a486e9af-3f47-4e22-8f70-5845ad9258f7,Sydneyburgh
+1,0,0,1,30,1,0,0,1,1,0,0,1,0,2,29,0,0,0,13,5,5,REC-065736,Mr. Corey Espinoza,SYN-343ea26c-585c-4fbe-95ef-87d341fe7fd5,Kelliton
+1,1,1,1,29,1,0,0,1,0,1,0,1,0,4,6,3,0,1,6,3,6,REC-042290,Dan Carpenter V,SYN-d1da957d-ed83-4a6b-b6a6-374f0c860318,North Stacey
+0,1,1,1,26,1,0,1,1,0,1,0,1,0,1,0,0,0,1,11,6,7,REC-023129,Alejandro Curtis,SYN-7ac87cd7-96a1-41da-aff4-ac8018f1523a,Lake Dustinfurt
+0,0,0,1,23,1,0,0,0,1,1,0,1,0,2,0,0,1,0,13,6,7,REC-011082,Dalton Francis,SYN-1e9b6750-3a70-433f-8047-013f6a660dd3,Port Traceyview
+0,0,1,1,28,0,0,0,1,1,1,0,1,0,3,0,0,0,0,9,6,8,REC-018492,Dr. Stuart Ayala,SYN-4b9dfa70-1e48-423b-8967-6c270b6789e0,West Dianaland
+1,0,0,1,23,1,0,0,1,0,1,0,1,0,3,0,2,0,0,7,5,8,REC-064074,Dr. Walter Ferguson,SYN-0bf88faa-a954-421e-b890-c0cda38f2d0c,Port Chelsea
+1,1,1,1,37,0,0,0,0,1,1,0,1,1,5,4,15,1,0,9,4,3,REC-063281,Yvonne Ortega,SYN-dbce1e3f-b9de-4dd6-a6de-ece09d17857a,Elijahbury
+1,1,1,1,32,1,0,0,0,1,1,0,1,0,2,0,0,1,0,11,6,8,REC-047094,Mr. Henry Perkins,SYN-fad9fa62-1f62-4103-a062-c69f8087743e,Port Kristopher
+1,1,1,1,35,1,1,0,1,0,1,0,1,0,4,0,2,1,1,8,4,1,REC-035301,Jose Burns,SYN-6a32170e-4b3e-4ea3-b3fe-afc46fcf01e2,Lake Audreyport
+0,0,0,1,25,0,0,0,1,1,1,0,1,0,1,0,0,0,0,3,5,8,REC-021921,Leon Hart PhD,SYN-af7090a5-b478-4a45-8ac8-3a2a8ef74be5,North Karashire
+1,1,1,1,47,1,0,1,1,0,1,0,0,1,4,1,3,1,0,9,4,5,REC-044170,Garrett Johns DVM,SYN-8ed46493-b0df-43ae-a85b-3e94da4b6557,Wolfestad
+0,0,0,1,30,1,0,0,1,0,1,0,1,0,3,0,0,0,1,4,6,8,REC-027141,Rachael Taylor DDS,SYN-2925e558-0ff1-4b79-a66e-425b7b446a84,Port Hannahville
+1,1,0,1,36,0,0,0,1,1,1,0,1,1,3,0,0,0,1,8,4,5,REC-052290,Jerome Moyer,SYN-1dd564fa-6dd4-469f-a121-d0825ae2a6dd,Port Tiffanyville
+0,0,0,1,22,0,0,0,0,1,1,0,1,0,2,0,0,0,0,9,5,6,REC-003840,Ryan Terry III,SYN-8355c4a9-ccb4-4c88-aff3-ee1d5ab8f9c9,South Sylvia
+1,0,1,1,28,1,0,0,1,1,1,0,1,0,3,0,15,0,0,12,6,5,REC-051645,Terry Morton MD,SYN-3434aa32-2f1d-4a5c-8430-db381e4721b8,Lake Jadeberg
+1,1,1,1,36,0,0,0,1,0,0,0,1,0,2,0,0,0,1,10,6,8,REC-046715,Dr. Jesus Dickerson,SYN-a8909776-5604-4ec8-84db-c896a38026ba,Lake Jocelyn
+1,1,1,1,27,0,0,0,1,1,1,0,1,0,2,0,0,0,0,5,6,8,REC-044508,Miss Brianna Medina,SYN-12bb27db-7d72-4c08-b1c3-c087c58b16fc,New Mikayla
+1,1,1,1,24,0,0,0,0,1,1,0,1,1,5,3,30,1,1,11,6,1,REC-035603,Miss Pam Key,SYN-9f8c330c-0e91-47dd-ac18-d32782a83e5b,New Sean
+1,1,1,1,27,0,0,0,1,1,1,0,1,0,3,0,0,0,0,10,5,5,REC-042615,Ms. Darlene Richardson DDS,SYN-49ac3e00-ea1e-42b1-b418-fe880ddc9f7d,Michelemouth
+1,1,0,1,28,0,0,1,1,1,0,0,1,0,3,0,0,0,1,13,4,5,REC-054390,Cassidy Nash,SYN-5a797c48-b415-44cd-8704-eb5b38ae584b,North Tammystad
+1,1,1,1,24,1,0,0,1,1,1,0,1,0,4,0,0,0,1,8,6,8,REC-059025,Pedro Tyler DDS,SYN-8afb0799-7896-4cf1-a348-e2e321e9a936,New Mario
+0,0,1,1,31,1,0,0,1,0,1,1,1,0,3,20,0,0,0,3,4,8,REC-013925,Crystal Mcintyre PhD,SYN-65b9fd7e-b623-4763-b9a4-59ab793f5f3a,West Kaylee
+0,0,1,1,24,1,0,0,1,1,1,0,1,0,1,0,0,0,1,4,6,8,REC-002535,Dr. Chase Castillo MD,SYN-a8c31022-2290-4c0c-90fe-b5e58953c672,Ortizfort
+1,1,0,1,35,0,0,0,1,1,1,0,0,1,4,20,30,0,0,10,3,1,REC-055141,Billy Stein II,SYN-f552e006-acb9-4751-8ffe-b0283edb5748,New Mia
+0,0,0,1,21,1,0,0,1,0,1,0,1,0,2,0,1,0,0,8,6,7,REC-020412,Mr. Roberto White,SYN-394c6fff-48e6-436b-91e9-f3c54542a31e,North Victoria
+0,1,1,1,26,1,0,0,0,0,1,0,1,0,2,0,0,0,1,8,6,8,REC-017334,Dr. Gene Perkins III,SYN-efcdff64-bc08-49c1-8916-d5cde29466e9,Abigailton
+0,0,0,0,27,0,0,0,1,1,1,0,1,0,1,0,0,0,0,7,5,8,REC-006501,Savannah Foley DDS,SYN-8b960462-ec18-48fa-8d32-d1f35f9e3f33,East Robinshire
+0,0,0,1,26,0,0,0,1,0,1,0,1,0,2,0,0,0,1,10,6,7,REC-003249,Kendra Dougherty DVM,SYN-1dae569b-7a22-4423-81a3-ae9df08c6530,North Kellieville
+1,1,0,1,32,1,0,0,0,1,1,0,1,0,3,0,0,0,1,8,5,7,REC-038607,Mr. Travis Reese,SYN-ce3d2201-8dd5-4721-9da2-a7782de8a0db,West Shannon
+1,1,1,1,39,0,0,0,1,1,0,0,1,0,2,0,0,0,1,10,3,4,REC-061439,Ms. Bianca Forbes,SYN-2eb6d310-b248-402a-adbc-6bc472f7e0d0,New Brent
+0,0,1,1,26,1,0,0,1,1,1,0,1,0,2,0,0,1,1,10,6,7,REC-024104,Mrs. Jasmine Downs DDS,SYN-f68b4b3e-454e-4a1b-839f-74a297611f3c,Coxshire
+0,1,1,1,39,1,0,1,1,1,0,0,1,0,3,0,7,0,1,11,4,5,REC-013203,Mrs. Ariel Estes MD,SYN-e2b2fadd-3df7-43e5-806e-cee9acb3d4a3,Lake Cynthiafort
+0,0,0,1,30,0,0,0,1,0,1,0,1,0,3,0,5,0,0,5,4,6,REC-022679,Mrs. Marisa Hurst DDS,SYN-5acc859b-d84a-47c2-b6a5-7cff3da15b45,New Toddtown
+0,0,1,1,26,0,0,0,1,1,1,0,1,0,3,3,7,0,0,10,4,7,REC-007695,Miss Sherri Washington,SYN-f2e94f0a-f5a7-43ff-a32e-9b8e3be7332c,North Laceyville
+0,0,0,1,25,0,0,0,0,1,1,0,1,0,3,7,10,0,0,13,5,5,REC-000814,Jay Wu,SYN-96874706-2e78-450b-9f09-bf41ab978acc,West Haley
+0,1,0,1,34,1,0,0,1,1,1,0,1,0,3,3,0,0,0,7,5,8,REC-004951,Dr. Daryl Clements PhD,SYN-51030800-cb53-4f73-ba39-51f0ef868d1b,Jaimeport
+0,1,1,1,32,0,0,0,0,0,1,0,1,0,3,0,0,0,0,4,5,8,REC-025863,Dr. Neil Sullivan,SYN-8b13f16c-3178-43f8-8377-ea710e778a6a,West Kylebury
+1,1,0,1,35,0,0,0,1,1,1,0,1,1,3,0,30,0,0,9,4,4,REC-067738,Ms. Ellen Patrick DDS,SYN-090ee9c6-0cdb-4917-810d-cba8023b9921,Valdezport
+0,0,0,1,20,0,0,0,1,0,1,0,1,0,1,0,0,0,0,7,6,8,REC-014649,Ms. Pamela Monroe,SYN-6a42f99e-a36a-456d-8d17-ca92055e7981,Franklinview
+1,0,1,1,30,0,0,0,0,1,1,0,1,0,4,0,0,1,0,10,6,3,REC-068978,Wanda Stephens MD,SYN-867dbaa1-9f86-41e6-8c0e-c8a37a7bf5b6,North Katie
+1,1,0,1,30,1,1,0,0,1,1,0,0,0,3,30,30,0,0,4,5,1,REC-045296,Dr. Cindy Nelson,SYN-7dfc01f0-8b3f-4c79-851a-61b17c90aac9,East Benjamin
+1,0,0,1,29,0,1,1,1,1,1,0,1,0,1,0,10,0,1,10,6,8,REC-046977,Wesley Stein Jr.,SYN-eaddb33d-07da-40eb-896f-71a6d1ff77c6,Brandonmouth
+1,1,1,1,33,0,0,0,1,0,1,0,1,0,3,0,7,0,1,9,4,5,REC-050217,Peggy Mason,SYN-59203927-d80b-47ff-91cb-56e61b73f53c,North Jeffery
+1,1,1,1,34,1,0,0,1,1,1,0,1,0,4,0,30,0,1,10,4,3,REC-060916,Mr. Donald Raymond Jr.,SYN-ac508858-b40a-4a4d-81ab-153193e31a71,New Michele
+0,1,0,1,22,1,0,0,1,1,1,0,1,0,1,0,0,0,0,10,6,7,REC-030667,Mr. Eric Hartman PhD,SYN-3731adf4-988c-4855-9121-b5845e59d015,Mauricemouth
+0,1,0,1,22,0,0,0,1,1,1,0,1,0,2,0,0,0,0,13,5,6,REC-013939,Mr. Lonnie Howard,SYN-12ece294-f07e-4659-a48f-7c3dc8ce41cd,Lake Kristine
+0,0,0,1,20,1,0,0,1,1,1,0,1,0,2,5,0,0,0,10,5,8,REC-003996,Hector Mcknight MD,SYN-b1d46651-7334-4e71-8533-abf3339f601b,New Elizabeth
+1,1,1,1,29,1,0,0,1,0,1,0,1,0,3,0,12,0,1,12,5,7,REC-067747,Mrs. Tonya Alvarez,SYN-9640dd13-7527-4fad-ac1f-3d740f2890b8,West Gabriel
+0,1,0,1,44,0,0,0,1,1,1,0,1,0,4,0,1,0,1,4,5,8,REC-028482,Dr. Don Roth IV,SYN-ef5299f9-1baa-4f37-abc9-af63be3fc275,Kayleemouth
+1,0,1,1,33,1,0,0,0,1,1,0,1,0,3,0,0,1,0,10,4,8,REC-057263,Olivia Daugherty,SYN-2fa58210-4914-4ecb-b2d9-add54377d031,North Javierville
+0,0,1,1,27,0,0,0,1,1,1,0,1,0,1,3,0,0,0,7,6,8,REC-021628,Miss Aimee Sawyer,SYN-d0549bac-356e-454d-b1c9-fd19c98a2a82,Deniseberg
+1,1,0,1,38,1,0,0,0,1,1,0,1,0,5,30,20,1,0,7,2,3,REC-062469,Dr. Justin Bond II,SYN-544c1ad9-385c-43e7-8023-4cced50e0835,Ashleeton
+0,0,0,1,27,1,0,0,0,1,1,0,1,0,2,0,0,0,1,4,6,7,REC-023218,Darren Brown,SYN-ef268c0a-3788-4bad-9e65-535b7b176368,South Gabriella
+0,0,0,1,25,0,0,0,1,0,1,0,1,0,3,0,0,0,0,12,6,6,REC-010331,Jesse Mooney DDS,SYN-5b99c178-727c-46c1-b33a-5ba16eb60c25,Port Colefort
+1,1,1,1,28,1,1,1,1,1,1,0,1,0,4,0,0,0,0,13,5,6,REC-052634,Johnathan Galvan,SYN-624f2c8c-28c3-4e01-ba75-2fc3306cb823,Dianechester
+0,1,1,1,31,0,0,0,1,0,1,0,1,0,3,0,0,0,1,8,6,8,REC-002732,Dr. Ray Barron,SYN-6a571fe3-8413-497c-89c3-e85116aa2e9a,Kimberlychester
+1,1,0,1,24,1,0,0,1,1,1,1,1,0,4,0,15,1,1,12,5,2,REC-057914,Ms. Mandy Hooper,SYN-62942c43-df55-48d3-bdf0-7458ea69ef9b,Port Christinahaven
+0,1,0,1,34,0,0,0,1,1,1,0,1,0,3,1,1,0,0,4,6,5,REC-020861,Ms. Alexa Hanson,SYN-42853dda-0a59-40a1-b746-c2062888f6d4,West Jermaine
+1,1,0,1,33,0,0,0,1,1,1,0,1,0,4,0,21,0,1,10,4,5,REC-046231,Ms. Hannah Graham MD,SYN-b20ab1c8-f681-4bac-bc8d-5973bde6261e,West Whitneyberg
+0,1,1,1,34,1,1,0,1,1,0,0,1,0,3,2,0,0,1,11,6,6,REC-001398,Stanley Mclean DVM,SYN-49ea95c8-adc9-43a1-a38b-7dd6f8ab4e5c,Lake Riley
+1,1,1,1,35,0,0,0,1,0,1,0,1,0,3,6,3,1,0,11,4,1,REC-056245,Kristopher Petty PhD,SYN-a6c5b08f-f3ee-4e10-bbcb-014546fd3e0f,Rojasshire
+1,1,1,1,26,0,0,0,1,1,1,0,1,0,4,0,12,1,0,9,4,1,REC-061075,Emily Oliver,SYN-5ec93d7d-780d-433f-a505-c1dfdfcc6573,West Christianfort
+0,1,1,1,19,1,0,0,1,1,1,0,1,1,2,0,29,0,0,10,6,7,REC-027634,Ricky Fletcher,SYN-6ac6ea4c-d7ca-41d7-ba3e-46763f1c0c41,West Lindsayport
+0,1,0,1,20,1,0,0,1,1,1,0,1,0,4,7,30,1,1,8,5,6,REC-001875,Mr. Jordan Hall II,SYN-01c99b68-025a-4ab3-8f63-a8cb2e40d035,Katelynfurt
+1,0,0,1,31,1,0,0,0,1,1,0,1,0,2,0,0,0,0,10,6,7,REC-046778,Miss Theresa Everett DDS,SYN-2935a0c0-061f-407e-a8d5-1f1b82b8ce3a,Ellisontown
+0,0,0,1,33,1,0,0,0,1,1,0,1,0,2,20,0,0,1,5,4,8,REC-018497,Noah Blake IV,SYN-1b1cf167-46d1-4424-b201-d3a05107e493,Josephborough
+1,1,1,1,33,1,0,0,0,1,1,0,1,0,2,0,0,0,0,8,6,4,REC-034912,Mr. Eddie Beltran MD,SYN-c1931e7a-48ca-44ab-b022-30dabdff0476,South Brianaland
+0,0,1,1,30,1,0,0,1,1,1,0,1,0,1,0,0,0,1,8,5,8,REC-026054,Yvonne Page,SYN-4e9c4c89-0878-4859-b581-82cf15146317,North Colleen
+1,0,0,1,32,0,0,0,0,0,1,0,1,0,3,0,1,0,0,5,6,8,REC-046337,Dr. Joseph Summers,SYN-68d2d84a-bf31-44fe-b114-5649c6d61243,North Yolanda
+0,1,1,1,27,0,0,0,0,1,0,0,1,0,3,0,0,0,0,11,5,4,REC-017705,Tom Mckinney III,SYN-5b3e2814-c77c-4181-95c9-f582abc71b92,Bernardhaven
+1,1,1,1,36,1,0,1,1,1,1,0,1,0,4,0,20,0,1,10,6,2,REC-040492,Darin Schwartz,SYN-3520510a-b809-49af-9137-b31b4b5b28ff,Glennshire
+0,1,1,1,27,1,0,1,1,0,0,0,1,0,1,0,0,0,1,8,4,3,REC-003251,Martha Herman,SYN-a7635398-c834-4895-9ac6-624c058c7b8b,Lake Rachelhaven
+1,1,1,1,31,1,0,1,1,0,1,0,1,0,3,0,0,0,1,13,5,6,REC-033981,Candace Gamble,SYN-09958702-8a8a-49e4-9135-445b6a43e402,Rodriguezview
+1,1,1,1,36,0,0,0,1,1,1,0,1,0,3,1,1,0,1,7,6,8,REC-038487,Clayton Burns,SYN-7f316478-bbca-4c35-831f-27aee7fc2b93,Carolynmouth
+0,0,0,1,32,0,0,0,0,0,1,0,1,0,3,0,0,0,1,8,4,7,REC-000750,Amanda Norman,SYN-122aeec4-ee39-4756-9419-2b1727552e9a,New Priscillaport
+1,0,1,0,28,1,0,0,0,0,0,0,0,0,4,30,15,0,1,6,4,2,REC-058368,Mrs. Kelli Roman,SYN-fd02d91b-5e11-4df5-b5b1-73383d6ed7b9,Shawntown
+0,1,1,1,26,1,0,0,0,1,1,0,1,0,3,1,1,0,0,10,5,5,REC-000157,Mrs. Nichole Stewart PhD,SYN-c23d2649-6756-405d-a75d-74ea9203967f,Lake Helenmouth
+1,1,1,1,31,1,0,0,1,0,1,0,1,0,3,0,0,1,1,10,5,7,REC-059036,Dr. Stefanie Short,SYN-4f94e5a2-5c76-439b-8e1f-57e995dc24f6,New Willie
+0,1,1,1,34,0,0,0,0,0,0,0,1,0,2,0,0,1,0,12,5,7,REC-022554,Mrs. Alejandra Richmond DVM,SYN-e567723a-4966-485d-bce2-295f7cec20f8,Lake Brandytown
+1,1,0,1,43,0,0,0,1,1,1,0,1,0,3,0,0,0,1,9,5,8,REC-054604,Larry Michael,SYN-e9a62f1e-2911-477d-acff-b509297a3c8a,Lake Brandy
+0,0,1,1,31,0,0,0,1,1,1,0,1,0,4,0,2,0,1,1,4,7,REC-019696,Mr. Marc Schaefer V,SYN-e0427fc4-369c-4465-a83b-749dbf233268,Port Joe
+1,1,1,1,31,1,0,1,0,1,0,0,1,0,5,0,7,0,1,9,6,5,REC-057102,Mr. Eugene Hatfield IV,SYN-60d62a09-940d-4e39-bbc8-1eec9fc77fd5,West Brandyshire
+0,0,0,1,32,0,0,0,1,1,1,0,1,0,1,0,0,0,0,3,6,8,REC-010514,Mr. Kyle Drake Jr.,SYN-14577960-811e-4d87-a777-54b266d30ba1,Antonioville
+0,1,0,1,21,0,0,0,1,1,1,0,1,0,3,0,3,0,0,13,5,6,REC-006296,Dr. Fred Walker,SYN-025faaa3-27df-4915-96f9-55fcdcd3e979,South Jill
+0,0,0,1,24,1,0,0,0,1,1,0,1,0,1,0,0,0,1,2,5,5,REC-018080,Mr. Jacob Cantrell,SYN-89adafd7-8708-46fe-9b72-88fb719e523e,Haaschester
+0,0,0,1,24,0,0,0,1,0,0,0,1,0,2,2,0,0,0,4,6,8,REC-019633,Jade Gardner DVM,SYN-f4204092-fd8c-4195-9a9c-3283546248c7,Nicholsonfurt
+1,1,1,1,36,1,0,0,1,1,1,0,1,1,4,15,2,0,0,8,5,6,REC-061157,Miss Brooke Ayers MD,SYN-b223b941-aabe-4f92-9941-4d791967ffa1,East Seth
+0,0,0,1,24,1,0,0,1,0,1,0,1,0,3,0,0,0,0,5,5,3,REC-008977,Miss Bonnie Freeman DDS,SYN-a4d6d900-6d36-4096-961e-b5399e606b9a,Arthurchester
+1,1,1,1,29,0,0,0,1,0,0,0,1,0,3,2,3,0,1,9,4,4,REC-067403,Dr. Seth Garrison,SYN-bc626121-1d56-46fc-be69-d76b3e006dde,Port Erikland
+1,1,1,1,32,1,0,0,0,1,1,0,1,0,4,10,25,1,1,8,4,6,REC-059307,Gary Vazquez,SYN-68e35944-e98f-406f-a40e-8c54ada51ff1,South Eugenemouth
+1,1,0,1,25,0,0,0,1,1,1,0,1,0,2,0,14,0,1,13,5,2,REC-036596,Dr. Chloe Thomas DVM,SYN-070b2009-9514-4420-8fcb-f66c527083dc,Edwinfort
+0,1,0,1,26,0,0,0,1,0,1,0,1,0,1,5,0,0,1,3,6,8,REC-033854,Ms. Kristen Pacheco,SYN-8824fd9d-4199-4eab-8c0e-46912a7dec78,Port Brianamouth
+1,0,0,1,30,0,0,0,1,0,1,0,1,0,2,0,3,0,1,6,6,5,REC-064381,Mr. Rodney Blackburn III,SYN-fab42062-7bf3-4c8f-9beb-2a7d328c883d,Priscillamouth
+0,0,1,1,24,0,0,0,1,1,1,0,1,0,2,1,1,0,0,8,4,8,REC-019869,Dr. Lori Lowe,SYN-286c1ee2-4542-4602-a1e3-5d6434805bbb,West Marvin
+1,1,1,1,40,1,0,0,1,1,1,0,1,0,3,0,0,1,0,8,4,2,REC-038808,Shannon Townsend MD,SYN-723618de-ddbc-4a79-9aba-ee8eb8568b8b,Kathyview
+1,1,1,1,42,1,1,0,1,1,1,0,1,0,5,20,15,1,0,7,4,3,REC-063862,Rick Yang DVM,SYN-a2320c04-abe3-4825-b805-ba004c087780,Abigailview
+1,0,1,1,25,1,0,0,1,1,1,0,1,0,3,5,7,0,0,9,5,8,REC-056332,Debra Berry,SYN-047c7b36-bd6f-4ac2-8d68-6047e9fd4b14,West Shelia
+0,0,0,1,19,1,0,0,1,0,1,0,1,0,2,0,0,0,1,12,2,3,REC-003333,Miss Virginia Hubbard DDS,SYN-4c351dc7-a972-4fb3-9de3-4cd0c4cb7244,Patriciachester
+1,0,0,1,39,0,0,0,1,0,1,0,1,0,3,3,0,0,0,5,5,8,REC-048569,Dr. Savannah Osborn,SYN-99aac892-1a9a-4c1b-9d30-601cafb51ca3,Darlenemouth
+1,1,0,1,44,0,0,0,1,1,1,0,0,1,3,10,30,0,1,5,4,4,REC-052031,Kristi Mora,SYN-0f1d7dc2-e4aa-46e6-8edb-e267685077f0,North Sarah
+1,1,0,1,30,1,0,0,1,1,1,0,1,0,4,0,0,1,1,8,5,8,REC-038342,Larry Summers,SYN-6085a92e-5775-45e2-a542-6350812aac97,South Veronicafort
+1,1,0,1,20,1,0,0,1,1,1,0,1,0,1,14,0,0,1,9,4,4,REC-048009,Mr. Marcus Leach,SYN-25805eef-0cb2-4ce8-b274-07873f99368a,Lake Monique
+1,1,1,1,29,0,0,0,0,0,0,0,1,0,2,0,0,0,1,7,5,2,REC-059422,Dr. Bobby Pineda,SYN-3b4f399a-e797-446a-ab10-1a8488b0380e,Port Kyle
+0,1,0,1,29,1,0,0,1,0,1,0,1,1,5,20,28,1,0,7,4,5,REC-018920,Miss Melody Reilly MD,SYN-5cb0863c-383b-4f37-b4f8-5ff12a0bf0f4,East Carlos
+0,1,1,1,30,0,0,0,1,0,1,0,1,0,3,0,0,0,1,4,6,8,REC-018895,Catherine Everett,SYN-daa5e39f-badb-4cf9-a258-3cb04926ddc7,North Abigail
+1,1,1,1,30,0,1,1,0,0,1,0,1,0,4,0,5,0,0,13,4,2,REC-052108,Micheal Case Jr.,SYN-56d0c0b7-b683-4029-867a-f25e84471504,South Sheryltown
+1,0,0,1,28,1,0,0,1,1,0,0,1,0,2,0,0,0,1,9,6,8,REC-041508,Bethany Santos,SYN-251e4a6d-2460-476b-a829-66f9227a1734,Sheriside
+1,0,0,1,26,1,0,1,1,0,0,0,1,0,3,0,0,0,1,13,5,7,REC-053568,Kristy Myers PhD,SYN-bdbb67d5-988d-4ff6-9ac8-b25814bf843f,East Hectorbury
+1,0,0,1,35,0,0,0,1,1,0,0,1,0,3,0,2,0,1,3,5,1,REC-047917,Edward Mcmahon MD,SYN-35116d23-90fa-4431-b7cf-87a2bf2d10be,West Paula
+0,1,0,1,27,1,0,0,0,1,1,0,1,1,3,3,0,1,0,12,5,7,REC-020226,Don Wilkerson,SYN-e798f141-ec0d-4060-b430-d662715771c2,Rosariofort
+0,0,1,1,38,1,0,0,1,1,1,0,1,0,3,2,20,1,0,9,5,4,REC-009741,Benjamin Guerrero IV,SYN-f8e11b32-e43f-438f-adf2-50264331099a,Janemouth
+1,1,1,1,38,0,0,0,1,0,0,0,1,0,2,0,0,0,0,10,6,5,REC-043669,Ms. Danielle Lambert DDS,SYN-09515dc5-9412-4f18-9eb5-49acb292b685,West Theresaview
+0,0,1,1,24,0,0,0,0,1,1,0,1,0,3,0,0,0,0,6,6,8,REC-008764,Miss Marcia Roman PhD,SYN-6da7d9a4-a630-4e41-b1aa-9d8bf750b785,Lewisport
+0,1,0,1,38,1,0,0,1,0,0,0,1,1,3,25,0,0,0,4,6,7,REC-015245,Miss Denise Reyes,SYN-7498a9bc-6da2-4ef4-a205-2cfbe355f000,Ashleeland
+0,1,1,1,27,1,0,1,0,0,1,0,1,0,2,0,0,0,1,9,6,8,REC-024211,Kristie Arroyo,SYN-d5e54238-04ec-4ea5-af6c-8eb7bf19e1a6,New Alexis
+0,1,1,1,31,1,0,0,1,1,1,0,1,0,2,0,0,0,0,11,6,6,REC-024220,Latoya Russo DVM,SYN-5c2894cf-6670-4198-9236-3c693109e5c7,West Olivia
+1,0,0,1,39,0,0,0,1,1,1,0,1,0,2,5,1,1,0,9,6,8,REC-058935,Dr. Beth Shelton DDS,SYN-495f4b57-d90c-4020-b2cd-14c7c14a9c51,Keithstad
+0,1,1,1,25,1,0,0,0,0,0,0,1,0,2,0,0,0,1,13,3,4,REC-016735,Mr. Casey Lambert,SYN-449d6787-eb6a-42a9-b04f-d12c299ee2c3,North Elijah
+0,1,1,1,31,0,0,0,0,0,0,0,1,0,3,0,15,0,1,8,6,3,REC-004868,Mr. Arthur Arellano Jr.,SYN-dfe90d1a-7698-4732-928e-46825ba38603,West Mark
+0,0,0,1,26,0,0,0,1,1,1,0,1,0,1,0,2,0,1,4,5,6,REC-010388,Lawrence Nixon,SYN-d5897534-e927-45ee-89ed-5e510c4c504a,Baldwintown
+1,1,0,1,27,0,0,0,0,1,1,0,1,0,4,0,0,1,1,13,4,3,REC-066769,Norman Zimmerman,SYN-e6ca66c3-422a-4175-893f-d0a40f5f1505,New Jesus
+0,0,1,1,26,0,0,0,1,0,1,0,1,0,2,3,0,0,0,8,6,8,REC-000161,Dr. Grant Conrad MD,SYN-748d27d7-cf3b-4a90-a0db-a32b47720ad4,Kimberlytown
+0,0,0,0,22,1,0,0,0,0,1,0,1,0,2,0,0,0,1,9,4,6,REC-013961,Dr. Jacqueline Liu PhD,SYN-3df9c1a4-bdd0-47bf-aca4-74dad363674a,Port Cristian
+1,1,1,1,33,0,0,0,1,0,1,0,1,0,3,0,2,0,0,4,6,2,REC-056708,Mr. Luke Zhang II,SYN-45e623d1-2636-4292-aee2-08c7f1d457ec,West Darrylland
+1,1,1,1,26,1,0,1,1,1,1,0,1,0,5,30,30,1,0,11,5,5,REC-053719,Darryl Boone III,SYN-46e3f6ae-2b94-4b58-a36a-1b00d3a077e0,East Sonya
+1,1,0,1,32,0,1,0,0,1,1,0,1,1,4,4,30,1,0,12,6,5,REC-054880,Erin Keller,SYN-43b4db89-f860-4027-81ba-847af7d6da96,Ryanfurt
+0,0,1,1,35,0,0,0,1,0,1,0,1,0,3,0,0,0,1,6,6,8,REC-033138,Billy Fischer Jr.,SYN-f0576742-e584-4b1c-b6fa-8ad712e463f5,Katrinachester
+1,1,1,1,25,0,0,0,0,0,1,0,1,0,3,0,0,0,0,12,4,5,REC-060454,Vincent Shannon,SYN-eb1b3230-05ee-4079-8a60-01755618aa66,East Suzannemouth
+1,1,0,1,29,0,0,0,1,1,1,0,1,0,3,0,2,1,0,11,5,7,REC-042937,Lori Tate DVM,SYN-55522da8-e8b1-46fb-aa45-766944d36aff,Irwinfurt
+0,1,1,1,34,1,0,0,1,1,1,0,1,0,4,0,15,0,0,10,5,7,REC-013310,Jody Berg,SYN-b78f5021-a0e6-4552-a68d-3876fbaac7a7,North Selena
+1,1,1,1,34,0,0,0,0,1,1,1,1,0,5,30,30,1,1,7,5,5,REC-052908,Cameron Russo PhD,SYN-29d3d9a7-eebb-4ac9-bc19-61cbcfe6dc62,Hooperport
+1,0,1,1,39,1,0,0,1,1,1,0,1,0,2,0,30,0,0,9,4,5,REC-039509,Mariah Case,SYN-e4228594-662c-4d14-845c-c25486069c6a,Benitezmouth
+1,0,0,1,24,1,0,0,1,1,1,0,1,0,3,1,0,0,0,9,4,8,REC-051542,Dr. Glen Archer MD,SYN-0613f0f7-362b-4ded-96b0-0a60cb477d36,East Nicolasshire
+1,1,1,1,20,1,0,0,0,1,1,0,1,0,3,10,0,0,0,11,5,6,REC-037915,Ms. Lori Chapman DDS,SYN-05b3b7ba-ce8a-48b1-a75e-127b4b9b2285,Lake Michael
+0,0,1,1,23,0,0,0,0,1,1,0,1,0,2,0,0,0,0,10,5,6,REC-009116,Dr. Leslie Fields,SYN-3f7fbf7c-d863-4ba2-b4ed-c9ece6ad55c5,Robinsonchester
+0,0,1,1,24,1,0,0,1,1,1,0,1,0,3,5,15,0,0,9,6,7,REC-015496,Dr. Jocelyn Hull,SYN-832d71c0-d154-4745-a9c9-3430e86c8d13,West Mindy
+0,0,1,1,29,1,0,0,1,0,1,0,1,0,2,2,0,0,1,6,5,7,REC-024719,Diana Holmes DDS,SYN-f8c03fbb-719d-4e32-9555-11d44652903e,Bradyland
+1,0,1,1,42,1,0,0,0,0,0,0,1,0,3,0,10,0,1,6,4,7,REC-046961,Wesley Woodward V,SYN-59d95ae3-c95a-4f4b-94e2-3886f4fc0716,East Sierratown
+0,0,1,1,32,1,0,0,1,0,1,0,1,0,4,5,15,1,0,8,5,2,REC-031493,Ariana Camacho,SYN-c2913084-7f62-4b72-a1d3-a581c08b13bc,Hopkinsberg
+0,0,0,1,29,0,0,0,1,0,1,0,1,0,2,0,0,0,0,10,5,6,REC-028515,Dr. Jocelyn Washington PhD,SYN-51503368-c93e-4b00-9f06-c30fc7cb01e9,Pedroborough
+1,1,1,1,27,1,0,0,1,1,1,0,1,0,4,0,5,0,0,8,6,7,REC-035849,Tammy Spears,SYN-8673a9fd-31ce-4b4b-8887-bdd51f8d9f7e,Gordonville
+0,0,0,1,26,0,0,0,1,1,1,1,1,0,3,1,0,0,0,8,5,8,REC-000041,Mr. Craig Eaton,SYN-842b23ed-f173-4cba-9b88-e5f29b9944c7,West Scott
+0,0,0,1,22,0,0,0,1,0,1,0,1,1,1,30,0,0,1,3,6,4,REC-011930,Miss Katie Simmons,SYN-523800e8-fe10-421c-abf5-dadc01996368,Ebonyburgh
+0,0,0,1,30,1,0,0,0,0,1,0,1,0,4,3,30,1,0,7,4,7,REC-004016,Darrell Jordan DVM,SYN-6d7eb98f-70b5-49d7-bfca-024a9b16b224,Stephenport
+1,1,1,1,33,1,0,0,1,1,1,0,1,0,3,0,0,0,1,10,6,3,REC-065603,Janet Barajas,SYN-4b672669-edf5-48d3-8de5-7d8159396e4f,West Johnnybury
+0,0,0,1,21,0,0,0,1,1,1,0,1,0,3,0,0,0,0,9,6,6,REC-013085,Mrs. Brittany Leon,SYN-ef35abf9-fa1a-412f-84af-f16ad7357692,Whitneyland
+1,0,1,1,25,0,0,0,1,1,0,0,1,0,3,0,2,0,1,9,6,8,REC-049847,Danielle House PhD,SYN-270f645c-dc24-4aae-b150-0c99b7accfed,Mosesfort
+1,1,1,1,45,1,0,0,1,0,1,0,1,0,5,30,30,1,0,7,5,5,REC-067140,Jacqueline Santana,SYN-bb09ee52-19c1-41b6-acfa-405eea44a547,Brianville
+0,1,0,1,35,0,0,0,1,0,0,0,1,0,3,1,3,0,1,6,6,8,REC-022488,Ms. Mikayla Macias MD,SYN-7bf83786-8398-450a-bff2-8e30c1298f8b,South Tasha
+1,1,1,1,34,0,0,0,0,0,1,0,1,0,3,0,10,0,0,9,4,5,REC-039621,Dr. Jon Nunez DDS,SYN-b1427fb8-c952-4699-b149-4de7ee262c20,Velezbury
+1,1,1,1,27,0,0,0,1,0,1,0,1,0,4,0,1,0,1,11,5,5,REC-052128,Rita Ali,SYN-7de15ca9-5abd-463c-98c6-3538f7ef5d3b,New Juanton
+1,1,0,1,24,1,0,0,0,0,1,0,1,0,3,0,3,0,0,11,6,6,REC-055777,Dr. Darrell Baxter,SYN-394e7f57-7982-4709-80d2-5fd22373e186,Connormouth
+0,0,0,1,30,1,0,0,1,0,1,0,1,0,2,0,0,0,1,7,6,7,REC-031932,Dr. Darin Walton,SYN-2f60500b-d1d0-432d-805c-82983d6826d9,Danielbury
+1,1,0,1,40,1,0,1,0,1,1,0,1,0,3,8,0,0,0,9,5,8,REC-057922,Desiree Quinn,SYN-5e32aa8c-f428-43c1-a8e8-0c57e434258a,New Derekshire
+1,1,1,1,25,1,0,1,0,1,0,0,1,0,2,0,30,1,1,11,6,2,REC-041334,Mrs. Gabrielle Dominguez DVM,SYN-243e4979-ce51-4b37-8756-d2af8d2a31da,Shelbyview
+1,0,0,1,42,1,0,0,0,0,0,0,1,0,4,10,10,1,0,9,4,5,REC-035723,Mrs. Ashlee Cantrell,SYN-20e61d7a-6ae3-4fd5-81a3-ee5b5766ebaa,Trevinoburgh
+1,1,1,1,30,1,0,1,0,0,1,0,1,0,3,0,0,1,0,12,5,4,REC-041333,Ms. Joyce Valdez DDS,SYN-e7ff6b4a-e99a-4c2a-813a-385d984efc85,Harringtontown
+1,1,0,1,33,1,0,0,1,0,0,0,1,0,2,0,14,0,1,11,4,6,REC-039213,Dr. Pedro Mcdonald PhD,SYN-c1e22131-7bae-4e07-9e0d-5f2fa185c5f4,Annton
+0,0,1,1,25,1,0,0,1,0,1,0,1,1,3,20,0,0,0,7,5,6,REC-028543,Jean Guzman,SYN-6d58b564-d270-49fd-a74c-58f18ebb638c,Hardinborough
+1,1,1,1,32,1,0,1,0,0,1,0,1,0,3,0,0,0,1,10,6,8,REC-062885,Tommy Avery III,SYN-bb745e92-8062-4309-8651-e8a276db76c7,Krystalton
+0,0,0,1,29,0,0,0,1,1,1,0,1,0,2,15,0,0,1,11,6,7,REC-000064,Dwayne Powers IV,SYN-871cb853-253b-4f0b-9f62-92a9cc4a0775,West Haydenmouth
+0,1,0,1,26,0,0,0,1,1,1,0,1,0,1,0,21,0,0,9,6,8,REC-004313,Felicia Grimes,SYN-243bdcc0-f6b7-407e-b088-bb3d6cd0fb79,South Cristianmouth
+1,1,1,1,32,0,0,1,0,1,1,0,1,0,3,0,2,0,0,10,5,6,REC-052138,Elaine Benjamin PhD,SYN-e2cd69de-bbdc-4cb4-bf42-5c0648d82385,North Melody
+0,0,1,1,16,1,0,0,1,0,1,1,1,0,1,0,0,0,0,11,6,3,REC-026886,David Swanson,SYN-71043ef1-b871-4f26-8720-49cc0153cbfd,Port Tom
+1,1,1,1,39,1,0,0,1,1,1,0,1,0,3,3,0,0,0,10,6,6,REC-047975,Ryan Mason,SYN-d3e22456-48ae-4db4-81cf-2a7edb90da63,Miaville
+0,0,0,1,26,1,0,0,1,0,1,1,1,0,2,0,0,0,0,9,6,8,REC-014645,Sonya Rogers,SYN-c1961d23-1984-46a9-9831-c832efcf302f,West Albert
+0,0,1,1,23,0,0,0,1,1,1,0,1,0,5,0,30,0,0,8,4,6,REC-002973,Dr. Lawrence Garner II,SYN-6166e678-0048-4f98-b38a-93487ae35ac1,Vernonberg
+1,0,0,1,48,0,0,0,0,1,1,0,1,0,3,0,30,1,0,9,6,8,REC-050830,Lonnie Dennis,SYN-bc03a721-b4bd-4e1b-ba7e-a281e776936c,Stephenhaven
+1,1,1,1,35,0,0,0,0,0,0,0,1,0,3,3,2,0,1,6,5,6,REC-040689,Dr. Richard Stephenson II,SYN-43c61b55-ee94-4201-bcb8-182b9cebcbc4,South Judy
+1,1,1,1,32,1,0,0,1,0,0,0,1,0,4,30,30,0,1,10,4,6,REC-055061,Lance Mckee,SYN-c6e9d6ea-f713-44bb-8095-581fb26a7675,East Ralph
+1,1,0,1,33,1,0,1,1,0,1,0,1,0,2,0,0,0,1,12,6,7,REC-048357,Scott Roy,SYN-bdb80f96-9448-48ee-acb9-1250933af1eb,Pearsonfort
+1,1,0,1,42,0,0,0,1,1,1,0,1,0,3,0,0,0,1,9,4,5,REC-059834,Breanna Perry,SYN-0a84affc-2e6a-4402-8f97-0a97b50a6068,Port Monique
+0,1,0,1,36,0,0,0,0,1,1,0,1,0,1,0,0,0,1,7,5,6,REC-022605,Mr. Andrew Maldonado MD,SYN-83f16fd8-afa7-4e2f-a774-495f01122fbb,Everettport
+0,0,0,1,21,0,0,0,0,0,0,0,1,0,1,30,0,0,0,5,5,2,REC-027646,Dr. Fred Walls,SYN-f9f02e0e-6213-4a77-95d4-c511a1cba239,Stanleybury
+1,1,1,1,36,0,0,0,1,0,1,0,1,0,2,0,0,0,1,8,6,8,REC-041390,Barbara Holland PhD,SYN-384bfcc0-5931-495b-9179-4fe9ec753ef2,South Rick
+1,1,0,1,25,1,0,1,1,0,1,0,1,0,2,0,0,0,1,9,5,8,REC-050152,Juan Calhoun PhD,SYN-965a0b0a-764e-42d8-a308-366541dd00aa,Herreraside
+1,1,1,1,39,0,0,0,1,1,1,0,1,0,2,0,0,0,0,7,4,1,REC-046800,Alyssa Hahn,SYN-fe4d0336-b310-4b87-99ba-97de8a3b145a,Karenbury
+0,1,1,1,29,1,0,0,1,0,1,0,1,0,3,0,2,0,1,5,5,8,REC-027103,Olivia Pennington,SYN-1551373e-e5be-4380-a01a-893a9df3ee9c,Lake Beth
+1,1,0,1,31,0,0,0,1,0,0,0,1,0,3,0,0,0,0,9,4,4,REC-065987,Sandy Booth PhD,SYN-2a8a81bf-2635-4fed-a1ec-78ed4b748991,Tonistad
+1,1,1,1,38,0,0,0,1,1,1,0,1,0,4,20,5,1,0,9,4,4,REC-050499,Tyrone Ibarra V,SYN-8e016729-e652-4d8d-b6b7-c666e48fe256,Reesebury
+0,0,0,1,26,1,0,0,1,1,1,0,1,0,1,0,0,0,1,2,6,4,REC-016791,Dr. Rickey Ryan,SYN-7a3ba6d2-827f-40a3-9c4f-372bc68be9fb,West Monica
+1,1,1,1,34,1,0,1,0,0,1,0,1,0,3,0,2,0,1,9,6,8,REC-067198,Jaime Vargas,SYN-7f4196cc-5b87-4792-97cc-2e235b177dcf,North Diana
+0,0,0,1,30,0,0,0,0,1,1,0,0,0,2,0,0,0,0,8,5,8,REC-006976,Jodi Mckay,SYN-c9787fe0-d93c-40de-b356-f3040be5e2bd,Douglastown
+1,1,1,1,23,0,0,0,1,1,1,0,1,0,3,0,30,0,0,13,5,3,REC-063195,Ricardo Sherman,SYN-b60b0d0e-87d1-4483-8488-fb0dc2721dff,Dominicton
+0,0,0,1,29,0,0,0,1,1,1,0,1,0,2,0,2,0,0,10,6,8,REC-027791,Jose Bean,SYN-906b6eb4-8092-481c-ac30-f84825c873c3,Port Chadfurt
+1,1,1,1,35,1,0,0,0,1,1,1,1,0,4,0,30,1,0,10,6,7,REC-035823,Russell Jensen,SYN-5bca78b6-b51a-4cb7-8211-480a2d843abe,Edgarside
+1,0,0,1,29,1,0,0,1,1,1,0,1,1,3,5,14,0,0,2,6,6,REC-049021,Ms. Cassidy Bradley,SYN-8507b558-bbc2-4f05-baa5-d29ec18d2ff3,East Heidi
+0,0,1,1,25,0,0,0,0,1,1,0,1,0,2,4,0,0,1,7,6,8,REC-033310,Mr. Geoffrey Cooke II,SYN-56ab5114-7938-4456-bbda-4953b7594d9a,Simonstad
+1,0,0,1,28,1,0,0,1,1,1,0,1,0,3,0,3,0,0,13,4,2,REC-053521,Miss Vickie Christensen,SYN-5e93986f-56a8-4083-a1a8-facbb9934e39,West Jeremyhaven
+1,1,0,1,34,0,0,0,1,1,0,0,1,0,3,0,0,0,0,7,4,7,REC-050318,Edward Maynard,SYN-9b1bd60a-9ca2-4c6c-a01f-5fa96408c210,Jennyside
+0,0,1,1,28,0,0,0,1,1,1,0,1,1,4,3,12,1,1,5,4,5,REC-013189,Grace Crane MD,SYN-a3803dd2-db6d-4297-85d5-433ced84ee34,Lake Joannville
+0,0,0,1,24,0,0,0,1,1,1,0,1,0,1,0,1,0,0,4,6,8,REC-033533,Mr. Hector White DVM,SYN-f9e700d1-bca6-4a4e-a07f-9dea97643a84,Aguilarburgh
+0,0,0,1,38,0,0,0,0,1,1,0,1,0,2,0,0,0,0,8,6,7,REC-013431,Stephen Hines,SYN-7e496d2a-5a42-4097-bf50-028b9546e7f3,Roseberg
+0,0,1,1,27,0,0,0,1,1,0,0,1,0,2,0,30,1,0,10,4,7,REC-004014,Rickey Murphy,SYN-2371345c-c042-473f-9be1-c4ef8419cff0,New Omar
+0,0,1,1,23,0,0,0,1,1,1,0,1,0,2,0,0,0,0,10,6,5,REC-002945,Mrs. Miranda Summers DDS,SYN-8ab61bc4-b976-474f-9868-d80954b23a5e,North Betty
+1,1,1,1,26,1,1,0,0,1,1,0,1,1,3,0,30,1,0,9,6,3,REC-051687,Cory Kaiser,SYN-933ebedb-e799-4a05-ae43-944d24c22faa,Dylanland
+1,1,1,1,45,0,0,0,0,0,1,0,1,0,4,15,30,1,0,11,3,1,REC-047820,Teresa Hurley PhD,SYN-58f908cd-fa9e-46ef-a4cb-7a9ec5cd5fa1,North Angel
+1,1,1,1,41,1,0,0,0,1,1,0,1,0,4,5,10,0,0,8,6,7,REC-066119,Martha Morrison DDS,SYN-921e6061-f314-4b31-b42c-60f8b942a0f0,Richton
+0,1,1,1,21,1,1,1,1,0,1,0,1,0,4,3,3,1,0,13,5,3,REC-002271,Shawna Booth MD,SYN-fe702ebb-4184-4d4f-a2aa-6dfcc1fa50fd,Shaunstad
+0,1,0,1,50,1,0,0,1,0,1,0,1,1,4,30,1,0,0,6,6,5,REC-019061,Herbert Chandler,SYN-6a852d7a-81c4-46b0-8e07-7dedd84d2d7d,Bentleyfurt
+1,0,1,1,28,1,0,0,1,0,0,0,1,0,2,15,7,0,0,10,5,5,REC-056462,Deborah Reynolds,SYN-fb57aa9b-82b4-4fdb-9580-f8bb9137e57d,Gregoryburgh
+0,0,1,1,31,0,0,0,1,1,1,0,1,0,2,0,0,0,0,2,6,8,REC-017209,Miss Tami Duarte DVM,SYN-32294002-8e64-4c8d-baf2-6fda50f8fcc2,North Manuelberg
+0,0,0,1,32,0,0,0,0,0,1,0,1,0,1,0,0,0,0,7,6,8,REC-011964,Mrs. Heather King PhD,SYN-03ef3657-5e3c-4ced-a6ee-8612d74d860b,Lake Stacieland
+0,1,0,1,33,1,1,0,1,1,1,0,1,0,4,1,30,1,0,5,4,1,REC-020304,Mr. Ryan Barton II,SYN-c2483ed4-62b5-43b0-b052-f8c904f09ccf,West Adam
+0,1,1,1,22,1,0,1,1,0,1,0,1,0,2,0,0,0,1,11,6,6,REC-027895,Dustin Patterson,SYN-fb72a2e1-fdcf-4712-9726-1bcd89af723a,Zhangtown
+0,1,0,1,32,1,0,0,1,1,1,0,1,0,2,0,0,0,1,6,5,7,REC-024691,Mrs. Catherine House,SYN-456e0e27-f6c2-43c7-82d4-1cc600d613de,West Kirkside
+0,0,1,1,19,1,0,0,1,1,1,0,1,0,3,0,0,0,1,13,6,8,REC-020184,Bailey Cameron,SYN-fddd8593-43a8-4cea-b23f-eae923d79bfa,South Lydiafort
+0,1,1,1,23,0,0,0,1,1,1,0,1,0,3,0,0,0,0,12,4,6,REC-021826,Malik Thompson Jr.,SYN-165ad1db-7d74-43d5-b5d0-b3abe4d43462,New Amber
+0,0,1,1,26,0,0,0,1,1,1,0,1,0,1,0,0,0,0,9,6,7,REC-004701,Dr. Sergio Mercer,SYN-5a606378-4381-4b52-b601-30792b0d7621,Randymouth
+1,1,1,1,44,1,0,0,0,0,0,0,0,0,3,0,2,1,0,9,4,3,REC-046256,Briana Wood,SYN-f61b5117-a24e-4e3c-91af-77e8d3885939,Darinton
+0,0,0,1,30,0,0,0,1,1,1,0,1,1,3,0,0,0,0,7,6,6,REC-003599,Damon Murray,SYN-7eaa57b7-076b-4aa6-a532-c51438ca2455,Ballardton
+0,1,0,1,27,0,0,0,0,1,1,0,1,0,4,0,0,0,0,13,4,5,REC-009092,Theresa Glass,SYN-c5ad345e-603b-4e3c-9209-89399bef1204,East Karishire
+0,0,0,1,38,0,0,0,1,1,1,0,1,0,2,0,5,0,0,4,6,8,REC-028308,Tami Diaz PhD,SYN-036af691-eab5-42c9-b73d-2780ca1b1f4f,Fredfurt
+0,1,0,1,31,0,0,0,1,1,1,0,1,0,3,30,0,0,0,5,6,8,REC-025440,Dr. Jacob Howell,SYN-a17f6d95-13e9-4947-9bb3-eb290eb0087d,Port Isabella
+1,1,1,1,34,1,0,0,0,1,1,0,1,0,3,0,0,0,0,13,5,3,REC-054805,Sean Ingram DVM,SYN-0bafaa1e-5446-4ea4-aefc-0d19d65213a4,Deborahburgh
+1,1,1,1,25,1,0,1,0,0,1,0,1,0,4,0,30,1,1,10,4,3,REC-034380,Bill Brennan,SYN-fe1b80d7-ec7b-4293-8123-b1706f5eb28a,North Travis
+0,0,0,1,27,1,0,0,1,1,1,0,1,0,1,0,0,1,1,13,5,7,REC-018015,Mr. Howard Lewis,SYN-da077358-5ad4-4d3c-9d9d-040b3c85af53,Braunbury
+1,1,1,1,27,0,0,0,1,0,1,0,1,0,3,3,6,0,1,11,5,7,REC-057904,Kristine Mclaughlin,SYN-c697c448-31c7-4fbf-9e11-be7ddf2bb289,Smithview
+0,1,0,1,39,0,0,0,0,0,0,0,1,0,3,0,2,1,0,13,4,3,REC-032250,Ms. Nichole Kemp DDS,SYN-3901e15e-7370-4ffc-b572-763cc6a3ca67,New Belindashire
+1,0,1,1,32,1,0,0,0,0,0,0,1,0,2,0,0,0,0,12,6,5,REC-051875,Holly Bailey,SYN-d057b769-00a6-4b3e-8fc3-d6fc6d58e33f,North Dominic
+0,1,0,1,43,0,0,0,1,0,1,1,1,0,1,3,0,0,0,8,6,8,REC-033254,Kara Garza,SYN-8bf689b0-b48f-40ca-a185-2054e5ade797,Mossfurt
+0,1,1,1,45,0,0,0,1,1,0,0,1,0,3,0,2,0,1,8,6,7,REC-005985,Ethan Mccormick DDS,SYN-1e013e2e-8ee7-4c42-8385-d6b4cd561b8c,East Antonioport
+1,1,1,1,34,0,1,0,0,1,1,0,1,1,2,0,0,0,1,3,4,5,REC-061331,Clarence Woodard MD,SYN-3a886b55-a17c-4535-acfd-3325a0af0c87,Weissmouth
+1,0,0,1,22,0,0,0,1,1,1,0,1,1,1,0,30,0,1,7,6,4,REC-039996,Miss Caroline Cowan MD,SYN-b96e37e5-24a0-4836-becb-82c565de49b3,Leachview
+0,0,1,1,20,1,0,0,0,1,1,0,1,0,1,14,0,0,0,13,4,6,REC-023441,Dr. Tristan Wheeler Jr.,SYN-7b9daa33-d097-426f-9c1b-54009063282b,Dawnchester
+0,1,1,1,29,0,0,0,0,1,1,0,1,0,3,0,1,0,1,5,5,7,REC-016394,Fernando Barry Jr.,SYN-1610cbeb-2ed7-49bb-817a-fd6e57e8be32,West Annetteside
+1,1,1,1,41,0,0,0,0,0,1,0,1,0,4,0,20,0,1,7,6,5,REC-063484,Dr. Charlotte Mayo PhD,SYN-67918f3a-721b-4533-922f-2dd555d06df3,South Kerrybury
+1,1,1,1,58,1,0,0,0,1,1,0,1,0,5,10,30,1,0,11,5,3,REC-041595,Traci Buchanan,SYN-8c652f89-084b-4c49-9857-7000b6c026ce,New Colebury
+0,0,1,1,31,1,0,0,1,1,1,0,1,0,3,0,5,1,0,11,5,6,REC-019183,Mrs. Norma Mooney DDS,SYN-2c2f490b-eda1-4356-8583-3e4256cda242,North Cristianburgh
+0,0,0,1,24,1,1,0,1,0,1,0,1,0,3,0,0,0,0,10,4,5,REC-004496,Dr. Jim Simmons II,SYN-97f47900-1ee4-4fd5-aac4-d54f4bcbacb0,East Rodney
+1,1,1,1,25,1,0,1,0,1,1,0,1,0,5,2,30,0,1,10,5,7,REC-059827,Ms. Shelley Braun DVM,SYN-825cdf50-8459-4de6-90f0-fec852733e16,Tristanmouth
+1,1,1,1,43,1,0,0,0,0,1,0,1,0,4,0,30,1,0,8,6,3,REC-043787,Miss Yvonne Chan,SYN-b69b0107-ca3b-4fd3-8dc0-8f84e97e15fb,New Tiffanytown
+0,1,0,1,72,0,1,1,1,1,1,0,1,0,5,0,30,1,0,10,5,2,REC-003417,Mrs. Grace Vang DVM,SYN-91d2021a-23b4-4d8f-8a9e-8748fbbb6750,Eduardoport
+1,1,1,1,27,0,0,0,0,1,1,0,1,0,3,0,0,0,0,9,4,6,REC-042243,Dr. Michelle Vasquez,SYN-03ceda51-d4ea-4128-ab96-609ffb365fc5,Gonzalezborough
+0,0,0,1,24,0,0,0,1,1,1,0,1,0,1,1,0,0,0,8,6,8,REC-003940,Mr. Billy Bartlett II,SYN-71a4225a-d013-4142-b687-31fa073b79b9,Grantfort
+0,0,0,1,22,1,0,0,1,0,1,0,1,1,4,30,14,0,0,1,4,6,REC-027472,Dr. Raymond Woodward V,SYN-1962ef12-8359-40b3-942e-7beceb98614b,Janetstad
+1,1,1,1,48,0,0,0,0,1,1,0,1,0,5,30,30,1,0,10,5,3,REC-054563,Dr. Destiny Liu DVM,SYN-fdbbe334-84eb-4b70-af32-12307ed9f34f,North Bailey
+0,0,1,1,30,1,0,0,1,1,1,0,1,0,4,14,3,1,0,8,4,2,REC-007143,Lance Graves,SYN-f51eb6b5-b4f7-4626-9537-c405eaae1812,North Mikayla
+1,1,1,1,29,1,0,0,1,0,1,0,1,0,4,0,4,0,1,8,4,3,REC-042580,Mrs. Caitlin Robinson,SYN-63450d9a-ddd7-4f0c-bb4a-f564409e76ed,South Bonnieview
+0,0,1,1,23,0,0,0,1,1,1,0,1,0,1,0,30,1,0,12,6,7,REC-018810,Mrs. Misty Weiss,SYN-c3c0d7aa-49b3-43a3-9d93-0d01fb448511,Shelleyburgh
+0,1,1,1,27,0,0,1,1,1,1,1,1,0,2,0,0,0,1,10,6,8,REC-002542,Ms. Ann Ellis PhD,SYN-29be20b6-5ccf-4377-bd60-07f6525a1a20,East Deborah
+0,1,0,1,29,1,0,1,1,0,1,0,1,0,5,0,28,1,1,9,4,6,REC-031413,Jillian Gill DDS,SYN-6fc115ad-e0ce-4e07-b941-197f3f015cf7,Nolanside
+0,0,1,1,26,1,0,0,1,1,0,0,1,0,2,0,0,0,1,11,5,5,REC-025925,Cesar Simmons DVM,SYN-6caf31a3-805a-4b9a-8d93-3c8619d58851,North Tristan
+1,1,1,1,25,1,1,1,0,1,1,0,1,0,5,0,30,1,1,13,4,5,REC-059271,Mr. Shannon Alvarado V,SYN-e9765040-20a7-4b02-b45e-053d798edba8,South Isabella
+0,1,0,1,27,1,0,0,1,0,1,0,1,0,4,5,30,1,1,8,3,3,REC-026596,Jane Mccall,SYN-befa6e31-1013-413f-807e-806011828087,North Candace
+0,0,0,1,24,1,0,0,1,0,1,0,1,0,1,0,0,0,1,3,6,7,REC-026436,Dr. Charlotte Travis DVM,SYN-730b779f-331b-4c49-aadd-b23400ba72af,South Kaylee
+0,1,1,1,24,1,1,0,0,0,0,0,1,0,4,0,0,0,0,10,3,5,REC-007104,Ryan Simpson Jr.,SYN-4917dd81-7272-4390-984d-324b4f5ba0f5,Thompsonton
+0,1,1,1,30,0,0,0,1,1,1,0,1,0,2,0,0,0,1,8,4,4,REC-029312,Mr. Jordan Ferguson,SYN-56d52f7f-fb9b-4bf3-a1f6-260fd70e2948,Cobbburgh
+0,0,1,1,27,0,0,0,1,0,0,0,1,0,1,0,0,0,1,11,6,8,REC-011160,Matthew Griffin,SYN-444a6eee-cb82-4da0-99d5-ab59579316d7,East Daniel
+1,0,1,1,33,0,0,0,0,0,0,0,1,0,3,0,0,0,1,11,6,8,REC-060323,Caitlin Forbes,SYN-10a785d3-3457-4b2c-89da-552dbf6bcfd7,Ruthhaven
+1,0,1,1,29,1,0,0,1,1,1,0,1,0,4,0,2,1,0,11,5,4,REC-063100,Dr. Michael Blair,SYN-54040831-4ab7-4b17-81d2-d469f523b29f,Ashleyville
+1,1,1,1,29,1,0,0,1,1,1,0,1,0,5,1,30,1,1,9,6,8,REC-042949,Cole Travis,SYN-ff4bb3b6-8ac7-4d03-9867-1add0af4bac6,South Brendantown
+1,1,1,1,24,0,0,1,1,1,1,0,1,0,3,0,0,1,0,13,4,5,REC-043564,Dr. Earl Nolan III,SYN-0085e7e1-2be7-424c-ac8d-badff813d3f5,Donnaport
+1,1,1,1,34,0,1,0,0,0,0,0,1,0,5,0,30,1,1,9,6,3,REC-063047,Gerald Reeves V,SYN-391288fb-c6d3-4226-b4d2-a48470ea0e95,New Diana
+1,1,0,1,30,1,0,1,0,0,0,0,1,0,4,10,3,1,1,10,4,7,REC-058776,Glen Odonnell,SYN-f0866d9b-4205-4fe0-a641-c3142e9ed46e,North Anne
+1,1,0,1,23,0,0,0,1,1,1,0,1,0,3,0,3,0,0,11,6,8,REC-046081,Dr. Alison Caldwell,SYN-e7746ed4-522d-4c8d-82d1-69d53695a527,West Darrenland
+1,1,1,1,28,0,1,0,0,1,1,0,1,0,3,0,0,0,0,8,5,6,REC-065435,Miss Beth Wyatt,SYN-f05b993b-7757-4ccc-94f8-caf09b40641b,Lake Sean
+1,0,0,1,21,1,0,0,1,0,0,0,1,0,2,0,0,0,1,9,5,8,REC-058130,Dr. Connie Newman,SYN-25b49b0b-1316-4dd0-9c0b-2a73044b280a,Whitneyland
+1,1,1,1,31,1,0,0,1,1,1,0,1,1,5,15,20,1,1,10,5,8,REC-056626,Mr. Derrick Delacruz MD,SYN-a30c30c8-4394-41f1-8e31-c8aab211fbe3,New Laurenmouth
+0,0,0,1,22,1,0,0,0,0,1,0,1,0,3,0,0,0,1,9,4,6,REC-033349,Miss Deanna Perry,SYN-9960685b-37d9-49b1-bed0-16d2bcb443c1,Serranobury
+1,1,1,1,33,1,0,0,1,0,0,0,1,0,3,0,4,0,0,10,4,2,REC-065334,John Roberts,SYN-74cb9eae-1e83-40ec-8acb-a15710368549,South Leslie
+0,1,1,1,24,0,0,1,1,1,1,0,1,0,1,0,0,0,1,11,6,8,REC-001626,Sandy Garcia DVM,SYN-35c5dd7d-6021-4aef-bb09-d61f875e922a,Sherryton
+1,1,1,1,33,0,0,0,1,0,1,0,1,0,5,12,18,1,0,6,5,1,REC-063647,Mr. Taylor Berg III,SYN-0d968090-c1b7-4955-ba75-88dcd1817a1f,South Gabriellafurt
+0,1,1,1,21,1,0,0,0,1,1,0,1,0,4,0,0,1,0,13,3,2,REC-022976,Sylvia Campbell,SYN-4b3975e5-94ea-4591-b12c-ab1e4c5797e9,Cathyborough
+0,1,1,1,29,1,0,0,1,1,1,0,1,0,2,0,5,0,0,10,4,5,REC-016125,Clarence Whitaker DVM,SYN-fb3c4b92-6048-43cf-bbbf-64832f5703bb,Sierraland
+1,1,0,1,24,1,0,1,1,0,1,0,1,0,5,0,30,0,1,12,5,3,REC-057443,Dr. Steve Little,SYN-342cfb57-ddab-4ddf-b380-9f9d03ba1611,North Reginaldville
+1,1,0,1,29,1,0,0,1,1,0,0,1,0,3,4,4,0,1,11,3,3,REC-041616,Stuart Sullivan,SYN-a2036589-7bda-4ea4-a599-fb115c34963a,East Christieton
+1,1,0,1,26,0,0,0,0,0,1,0,1,0,5,30,4,1,0,7,4,4,REC-050554,Ms. Christy Andersen,SYN-e19cf5f4-da86-4eb3-845c-c741329c176d,Port Kaitlyn
+0,0,1,1,21,0,0,0,1,1,1,0,1,0,5,0,30,0,1,4,5,8,REC-011257,Mr. Craig Benjamin IV,SYN-35a12d71-3a37-4b6f-97b0-e14a54a76813,Robertstown
+1,1,1,1,34,1,0,1,0,1,1,0,1,0,4,10,18,1,0,10,4,2,REC-039100,Chris Mcgee,SYN-b9573058-7d85-4d72-8c9f-6808157e1a47,Pachecoville
+1,0,0,1,43,1,0,0,0,0,1,0,1,0,4,30,15,0,1,6,6,8,REC-046916,Michael Stanton MD,SYN-b2ca4547-b9ab-447e-aaae-4bc0b143fe2f,Howardshire
+0,0,0,1,23,1,0,0,0,0,1,0,1,1,1,20,0,0,1,3,4,5,REC-030701,Laurie Santos,SYN-8fce3698-10f6-40fd-8c6b-1d36fc9bf11e,Kendraport
+0,0,1,1,34,1,0,0,1,1,1,1,1,0,1,0,1,0,0,11,6,7,REC-027395,Dr. Caitlin Terrell DDS,SYN-20f8f106-871c-4122-b554-c941fa6ceac3,East Jeremiahmouth
+0,0,0,0,20,0,0,0,1,1,1,0,1,0,2,2,0,0,0,5,6,8,REC-024998,Hunter Sutton II,SYN-b2d9908f-3493-4759-b1e4-03e842d068cb,Morrisbury
+0,0,0,1,22,0,0,0,1,1,1,1,1,0,1,1,3,0,0,1,6,7,REC-000404,Mrs. Kristie Hardy DDS,SYN-58d00c11-b905-461b-845a-b1616c466e0c,Camposton
+1,1,1,1,32,0,0,0,0,0,1,0,1,0,5,10,30,1,0,10,4,4,REC-042157,Mrs. Gwendolyn Quinn MD,SYN-eba315a5-0e70-427b-ad33-568a70e02f51,Robinsonside
+1,1,1,1,34,0,0,1,1,1,1,0,1,0,4,0,25,1,1,13,4,5,REC-053699,Ms. Sabrina Jefferson,SYN-33c2604f-ee8c-450a-8870-57f829a59c38,New Zoe
+0,1,0,1,31,0,0,0,1,1,1,0,1,0,3,3,2,1,1,9,4,4,REC-005989,Dr. Stanley Cooke II,SYN-3a17cacd-29ec-46de-9508-33c6ff1b7810,West Edward
+1,0,0,1,21,0,0,0,1,1,1,0,1,0,4,20,30,1,0,8,5,6,REC-066588,Mr. Taylor Bond IV,SYN-c45d9b41-9174-48f7-b80f-bf6ce5de7ba9,Savannahmouth
+0,1,1,1,29,1,0,1,0,0,0,0,0,1,5,0,0,1,1,7,4,1,REC-033067,Melanie Day,SYN-6622057e-6099-4320-9585-25b74da043c9,East Terrytown
+1,1,0,1,38,0,0,0,1,1,0,0,1,0,4,14,14,1,0,8,5,6,REC-036225,Nichole Vega DDS,SYN-a28268d1-7c80-4e68-84f8-6c4463cae400,Port Mason
+0,0,0,1,26,0,0,0,0,0,1,0,1,0,1,0,0,0,1,3,5,5,REC-012856,Ms. Miranda Bartlett PhD,SYN-fd42e992-afc6-4e93-9b9f-9ff0dcfc18ba,Aaronbury
+1,1,1,1,34,0,0,0,0,1,1,0,1,0,5,20,30,1,0,8,5,4,REC-061705,Eugene Farley V,SYN-6c5015f6-59e3-4bc1-9475-1bd8e6cf2b0e,North Karl
+1,1,1,1,37,1,0,0,0,0,0,0,1,0,5,28,28,0,1,8,5,3,REC-037642,Donald Barber DVM,SYN-822cb038-5d72-4925-9e25-f06406f1dbfe,Lake Derrickchester
+0,0,0,0,23,1,0,0,1,0,1,0,1,0,2,0,0,0,1,5,5,7,REC-026339,Christie Kane MD,SYN-8a298366-96df-4ae7-b7f2-bd6f07c0b41e,West Carl
+0,0,0,1,23,0,0,0,1,1,1,0,0,0,3,0,0,0,1,6,4,6,REC-011877,Mr. Juan Montes MD,SYN-dd8eb724-d46e-4e11-9807-e7eaae72f62f,Deleontown
+0,0,0,1,24,0,0,0,1,0,1,0,1,0,2,0,0,0,0,8,6,8,REC-032645,Miss Madeline Holt,SYN-8e3cafd5-34cf-4c59-bdf0-67fb1e777e5b,Pittschester
+1,1,1,1,28,0,0,0,1,1,1,0,1,0,4,0,3,1,1,13,6,4,REC-036334,Willie Goodwin MD,SYN-eccf05ea-e469-4e7f-aab7-fb33a4119fef,North Sheenaburgh
+0,1,0,1,31,0,0,0,0,0,1,0,1,0,3,0,1,0,0,4,5,2,REC-004761,Mrs. Theresa Holland,SYN-010ad60d-fef6-4711-a911-929a0bd09f19,Moratown
+0,0,1,1,31,1,0,1,0,0,1,0,1,0,5,20,15,1,0,8,5,2,REC-026112,Larry Chavez,SYN-e175f514-4372-441c-8704-ccdc4292daf6,North Jobury
+0,0,0,1,27,0,0,0,1,0,1,0,1,0,1,10,30,0,0,4,6,1,REC-003740,Miss Jody Blackburn DVM,SYN-01003ce0-a179-432d-ad0f-8a8e2b76426f,East Laurafurt
+0,0,0,1,21,0,0,0,0,0,1,0,1,0,3,0,10,0,0,7,3,5,REC-031270,Dr. Jimmy Howard,SYN-26d66e18-c028-4c2c-8fba-89090ce26ca3,Marshmouth
+1,1,1,1,27,0,0,0,1,1,1,0,1,0,2,0,0,0,0,10,6,7,REC-037034,Kaitlyn Macias,SYN-54957c01-5e75-4c2c-ad87-e93d86fcdee7,New Noahbury
+1,1,0,1,38,1,0,0,1,0,1,0,1,0,4,2,5,0,1,8,3,5,REC-063390,Benjamin Conrad,SYN-95b2adb0-df5b-41d8-a320-b108d3d93334,Rileyland
+0,0,1,1,23,0,0,0,1,1,1,0,1,0,1,0,0,0,0,11,6,8,REC-000129,Adrian Dickson II,SYN-75df455d-e6ab-46c0-af8d-79ce4781c9d9,Ethanport
+1,0,1,1,29,0,0,0,1,0,1,0,1,0,1,0,0,0,1,8,6,8,REC-047027,Destiny Cole,SYN-db75a5f7-d945-4442-993e-6a07750e28e6,Arnoldbury
+1,1,1,1,37,0,0,0,1,1,1,0,1,0,2,0,0,0,0,7,6,8,REC-047735,Shawn Mullins MD,SYN-fbb4819a-d213-4d23-a012-27ed2a54fded,East Angel
+1,1,1,1,35,0,0,1,1,1,1,0,1,0,5,15,30,1,1,9,5,6,REC-042109,Dr. Jeremiah Jennings Jr.,SYN-b74f4620-56fe-4157-9960-431be0286584,South Valerieland

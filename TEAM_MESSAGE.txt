@@ -1,0 +1,9 @@
+Role 1 files are ready in the project package. The raw dataset has 70,692 records and 22 columns, with no missing cells. Removing 1,635 exact duplicate rows leaves 69,057 records (class 0: 49.18%; class 1: 50.82%).
+
+Run prepare_data.py after installing requirements.txt to create all final files. It generates Faker demo identities, six globally disjoint member/nonmember files for sizes 500, 2,000 and 10,000, and a 44,057-record shadow_pool. There are 21 pairwise overlap checks.
+
+Use load_data.py or the 21 feature names in data/model_schema.json for model training; exclude all synthetic identity metadata. Fixed DP feature bounds and the explicit BMI clipping policy are documented in the schema and README.
+
+k-anonymity on Age + Sex + Income + Education gives 75 singleton records and 398 records in groups smaller than 5. The results and English Data and Ethics report are included.
+
+Please share the group repository link when Role 5 creates it so these files can be uploaded. No message has been sent automatically.

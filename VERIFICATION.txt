@@ -1,0 +1,15 @@
+Verified against the supplied CSV:
+- 70,692 raw records; 22 columns; no missing cells.
+- 1,635 exact duplicate rows removed; 69,057 clean records; zero remaining duplicates.
+- Clean classes: 33,960 class 0; 35,097 class 1.
+- Quasi-identifiers: Age, Sex, Income, Education.
+- 1,054 equivalence classes; 75 singleton records; 398 records in groups below 5.
+- Core partition functions: correct sizes, full coverage, reproducible seed 42, 21 pairwise disjointness checks.
+- A deliberately introduced overlap was correctly rejected.
+- Model schema: 21 ordered features, no synthetic metadata, explicit fixed bounds.
+- All Python source files compile.
+
+Local execution limitation:
+The execution environment could not access PyPI to install Faker. Therefore the complete Faker generation and report-export pipeline has not been executed here. The six identity-enriched split CSVs, synthetic_dataset.csv, shadow_pool.csv and final report will be created when you install requirements.txt and run prepare_data.py in your VS Code terminal. Only the actual data_check outputs are pre-generated in this package.
+
+GitHub publication is pending because the group repository does not exist yet. No message has been sent to the group.

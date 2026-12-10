@@ -1,0 +1,69 @@
+{
+  "seed": 42,
+  "python_random_seed": 42,
+  "pandas_version": "3.1.2",
+  "faker_version": "40.69.0",
+  "clean_input_sha256": "ca3ada48852cae38e08915cdf8dfa2a64e04980e4ab1f237cc27524b1eade8be",
+  "split_policy": "All six target groups and shadow_pool are globally disjoint, including across hospital sizes; class proportions approximately match the clean dataset.",
+  "overlap_pairs_checked": 21,
+  "total_overlaps": 0,
+  "synthetic_identity_notice": "Names, identity codes and cities are invented with Faker. SYN codes are demo identifiers, not government-issued identity numbers. These fields do not identify original respondents.",
+  "excluded_from_model_features": [
+    "record_id",
+    "synthetic_name",
+    "synthetic_id",
+    "synthetic_city"
+  ],
+  "reproducibility": "Reuse the same raw input, seed, Python and pinned package versions. Faker output may change between versions.",
+  "files": [
+    {
+      "file": "data/splits/500/members.csv",
+      "records": 500,
+      "class_0_count": 246,
+      "class_1_count": 254,
+      "class_1_percentage": 50.8
+    },
+    {
+      "file": "data/splits/500/nonmembers.csv",
+      "records": 500,
+      "class_0_count": 246,
+      "class_1_count": 254,
+      "class_1_percentage": 50.8
+    },
+    {
+      "file": "data/splits/2000/members.csv",
+      "records": 2000,
+      "class_0_count": 984,
+      "class_1_count": 1016,
+      "class_1_percentage": 50.8
+    },
+    {
+      "file": "data/splits/2000/nonmembers.csv",
+      "records": 2000,
+      "class_0_count": 984,
+      "class_1_count": 1016,
+      "class_1_percentage": 50.8
+    },
+    {
+      "file": "data/splits/10000/members.csv",
+      "records": 10000,
+      "class_0_count": 4918,
+      "class_1_count": 5082,
+      "class_1_percentage": 50.82
+    },
+    {
+      "file": "data/splits/10000/nonmembers.csv",
+      "records": 10000,
+      "class_0_count": 4918,
+      "class_1_count": 5082,
+      "class_1_percentage": 50.82
+    },
+    {
+      "file": "data/shadow_pool.csv",
+      "records": 44057,
+      "class_0_count": 21664,
+      "class_1_count": 22393,
+      "class_1_percentage": 50.8273
+    }
+  ]
+}

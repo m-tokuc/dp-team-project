@@ -1,0 +1,8 @@
+file,records,class_0_count,class_1_count,class_1_percentage
+data/splits/500/members.csv,500,246,254,50.8
+data/splits/500/nonmembers.csv,500,246,254,50.8
+data/splits/2000/members.csv,2000,984,1016,50.8
+data/splits/2000/nonmembers.csv,2000,984,1016,50.8
+data/splits/10000/members.csv,10000,4918,5082,50.82
+data/splits/10000/nonmembers.csv,10000,4918,5082,50.82
+data/shadow_pool.csv,44057,21664,22393,50.8273

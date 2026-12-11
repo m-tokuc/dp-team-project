@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 backend/logs.db
 .DS_Store
+.venv312/

@@ -1,0 +1,16 @@
+hospital_size,train_patients,defense_mode,threshold_auc,tpr_at_1fpr
+small,500,full_probability (Exact),0.8223,0.0
+small,500,"Rounding (2 Decimals, 0.01)",0.8223,0.0
+small,500,"Rounding (1 Decimal, 0.1)",0.8133,0.0
+small,500,rounded_risk (3 Risk Tiers),0.7643,0.0
+small,500,label_only (Binary 0/1 Only),0.631,0.0
+medium,2000,full_probability (Exact),0.8016,0.0
+medium,2000,"Rounding (2 Decimals, 0.01)",0.8016,0.0
+medium,2000,"Rounding (1 Decimal, 0.1)",0.7914,0.0
+medium,2000,rounded_risk (3 Risk Tiers),0.7334,0.0
+medium,2000,label_only (Binary 0/1 Only),0.632,0.0
+large,10000,full_probability (Exact),0.7934,0.0
+large,10000,"Rounding (2 Decimals, 0.01)",0.7934,0.0
+large,10000,"Rounding (1 Decimal, 0.1)",0.786,0.0
+large,10000,rounded_risk (3 Risk Tiers),0.7319,0.0
+large,10000,label_only (Binary 0/1 Only),0.6235,0.0

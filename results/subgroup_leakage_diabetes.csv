@@ -1,0 +1,3 @@
+group_column,group_value,n_members,n_nonmembers,threshold_auc_normal,tpr_at_1fpr_normal,member_mean_conf,nonmember_mean_conf,threshold_auc_dp_eps1,tpr_at_1fpr_dp_eps1
+Diabetes_binary,0,984,984,0.7632,0.0,0.8663,0.6315,0.5104,0.0
+Diabetes_binary,1,1016,1016,0.8484,0.0955,0.8709,0.653,0.4974,0.0

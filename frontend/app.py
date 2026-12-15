@@ -700,8 +700,9 @@ with tab1:
                 '</div>'
                 '<div class="acard">'
                 '<div class="lbl" style="margin-bottom:6px;">Differential Privacy Guarantee</div>'
-                '<div class="sub">Models trained with smaller privacy budgets (<b>ε = 1.0, 0.5</b>) bound how much any single '
-                'patient record can shift output probabilities, neutralizing Membership Inference Attacks.</div>'
+                '<div class="sub">Every DP model (<b>ε = 10 down to 0.01</b>) bounds how much any single patient record can '
+                'shift output probabilities, pushing Membership Inference Attacks down to random guessing. '
+                'Smaller ε gives a stronger guarantee but lowers accuracy.</div>'
                 '</div>'
             )
 

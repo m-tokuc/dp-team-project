@@ -12,8 +12,9 @@ API and infer: *"this person is a patient of this hospital."*
 The project:
 1. Demonstrates the leak live on realistic (synthetic, de-identified) hospital data.
 2. Measures how the leak changes across three hospital sizes (small / medium / large).
-3. Shows that heuristic mitigations (hiding probabilities, rounding, regularised models) do not close
-   the leak, while DP training (ε ∈ {10, 5, 2, 1, 0.5}) provides a formal guarantee.
+3. Shows that output-level mitigations (hiding probabilities, rounding) do not close the leak. A
+   regularised (tuned) model reduces it on average but gives no formal guarantee, while DP training
+   (ε from 10 down to 0.01) bounds the influence of every individual record.
 
 ## Architecture
 ```
@@ -68,11 +69,11 @@ evaluated against the real training set of each hospital size.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python scripts/create_dummy_models.py     # optional: 21 placeholder models trained on the real splits
 uvicorn backend.main:app --reload         # Terminal 1 (API on :8000, docs at /docs)
 streamlit run frontend/app.py             # Terminal 2 (dashboard)
 ```
 Real models from Role 2 (`normal`, `tuned`) and Role 3 (`diffprivlib` DP models across 8 ε budgets) are already included in `models/`.
+They require **scikit-learn 1.5.2**. Do **not** run `scripts/create_dummy_models.py`: it overwrites the real models with non-private placeholders.
 
 ## Role 1: data preparation and ethics
 

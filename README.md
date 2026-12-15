@@ -44,8 +44,8 @@ The single source of truth for features and bounds is [`data/model_schema.json`]
 | `medium` | 2,000 | 2,000 |
 | `large` | 10,000 | 10,000 |
 
-**Model file naming:**
-`models/{small|medium|large}_{normal|tuned|dp_eps_10.0|dp_eps_5.0|dp_eps_2.0|dp_eps_1.0|dp_eps_0.5}.joblib`
+**Model file naming (30 models loaded automatically):**
+`models/{small|medium|large}_{normal|tuned|dp_eps_10.0|dp_eps_5.0|dp_eps_2.0|dp_eps_1.0|dp_eps_0.5|dp_eps_0.1|dp_eps_0.05|dp_eps_0.01}.joblib`
 
 Models must be scikit-learn compatible (`predict_proba`, classes `0/1`) and trained on these **21 features in this exact order**
 (use `load_data.load_model_data()`; never train on `record_id`, `synthetic_name`, `synthetic_id`, `synthetic_city`):
@@ -72,10 +72,7 @@ python scripts/create_dummy_models.py     # optional: 21 placeholder models trai
 uvicorn backend.main:app --reload         # Terminal 1 (API on :8000, docs at /docs)
 streamlit run frontend/app.py             # Terminal 2 (dashboard)
 ```
-Drop real models into `models/` and restart the API; they are picked up automatically.
-
-> The models currently in `models/` are **placeholders** (plain RandomForests; the `dp_eps_*` files are
-> NOT differentially private). Roles 2 and 3 overwrite them with the same file names.
+Real models from Role 2 (`normal`, `tuned`) and Role 3 (`diffprivlib` DP models across 8 ε budgets) are already included in `models/`.
 
 ## Role 1: data preparation and ethics
 
@@ -90,7 +87,7 @@ python prepare_data.py
 ```
 
 ## API
-Endpoints: `GET /health`, `GET /models`, `POST /predict`, `GET /logs?limit=50`.
+Endpoints: `GET /health`, `GET /models`, `POST /predict`, `POST /predict_batch`, `GET /logs?limit=50`.
 
 Response modes for `POST /predict`:
 - `full_probability` — returns the class-1 probability (rounded to 4 decimals)

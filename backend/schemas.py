@@ -1,5 +1,5 @@
 """Request/response schemas. Feature order and bounds follow data/model_schema.json (CDC BRFSS 2015)."""
-from typing import Literal, Optional
+from typing import List, Literal, Optional
 
 from pydantic import BaseModel, Field
 
@@ -54,3 +54,20 @@ class PredictResponse(BaseModel):
     prediction: int
     probability: Optional[float] = None
     risk_label: Optional[str] = None
+
+
+class BatchPredictRequest(BaseModel):
+    hospital_size: Literal["small", "medium", "large"]
+    model_type: str
+    response_mode: Literal["full_probability", "rounded_risk", "label_only"] = "full_probability"
+    records: List[PatientFeatures]
+
+
+class BatchPredictResponse(BaseModel):
+    hospital_size: str
+    model_type: str
+    response_mode: str
+    count: int
+    predictions: List[int]
+    probabilities: Optional[List[float]] = None
+    risk_labels: Optional[List[str]] = None

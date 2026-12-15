@@ -51,5 +51,29 @@ class ModelManager:
         p1 = float(proba[classes.index(1)]) if 1 in classes else 0.0
         return int(p1 >= 0.5), p1
 
+    def predict_batch(self, hospital_size, model_type, features_rows):
+        key = f"{hospital_size}_{model_type}"
+        if key not in self.models:
+            raise KeyError(key)
+        model = self.models[key]
+        bmi_i = FEATURE_ORDER.index("BMI")
+        rows = []
+        for row in features_rows:
+            vals = list(row)
+            vals[bmi_i] = min(max(vals[bmi_i], BMI_BOUNDS[0]), BMI_BOUNDS[1])
+            rows.append(vals)
+        if hasattr(model, "feature_names_in_"):
+            X = pd.DataFrame(rows, columns=FEATURE_ORDER)[list(model.feature_names_in_)]
+        else:
+            X = np.asarray(rows, dtype=float)
+        proba = model.predict_proba(X)
+        classes = list(model.classes_)
+        if 1 in classes:
+            p1s = [float(v) for v in proba[:, classes.index(1)]]
+        else:
+            p1s = [0.0] * len(rows)
+        preds = [int(p >= 0.5) for p in p1s]
+        return preds, p1s
+
 
 model_manager = ModelManager()

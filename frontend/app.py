@@ -17,7 +17,10 @@ FEATURES = [
     "GenHlth", "MentHlth", "PhysHlth", "DiffWalk", "Sex", "Age", "Education", "Income",
 ]
 SIZES = {"small": 500, "medium": 2000, "large": 10000}
-DP_MODELS = ["dp_eps_10.0", "dp_eps_5.0", "dp_eps_2.0", "dp_eps_1.0", "dp_eps_0.5"]
+DP_MODELS = [
+    "dp_eps_10.0", "dp_eps_5.0", "dp_eps_2.0", "dp_eps_1.0",
+    "dp_eps_0.5", "dp_eps_0.1", "dp_eps_0.05", "dp_eps_0.01",
+]
 MODEL_TYPES = ["normal", "tuned"] + DP_MODELS
 MODES = ["full_probability", "rounded_risk", "label_only"]
 DEMO_POOL = 150
@@ -389,6 +392,21 @@ def predict(size, model_type, mode, features):
     return r.json()
 
 
+def predict_batch(size, model_type, mode, records):
+    r = requests.post(
+        f"{API}/predict_batch",
+        timeout=60,
+        json={
+            "hospital_size": size,
+            "model_type": model_type,
+            "response_mode": mode,
+            "records": records,
+        },
+    )
+    r.raise_for_status()
+    return r.json()
+
+
 @st.cache_data
 def load_split(n: int):
     base = DATA / "splits" / str(n)
@@ -455,8 +473,12 @@ def risk_gauge(prob: float):
 def benchmark_chart(accs: dict, size: str, thr: float):
     labels = ["Standard", "Tuned"] + [f"DP ε={m.split('_')[-1]}" for m in DP_MODELS]
     values = [accs[m] for m in MODEL_TYPES]
-    # Burgundy (vulnerable) -> Warm Amber -> Deep Ocean Blue -> Turquoise -> Sea-Green
-    colors = [BURGUNDY, "#B45309", "#0B4F6C", "#0D6E8A", "#0E8A9E", "#14968A", "#0F766E"]
+    # Burgundy (vulnerable) -> Warm Amber -> Deep Ocean Blue -> Turquoise -> Sea-Green across all 8 DP budgets
+    colors = [
+        BURGUNDY, "#B45309",
+        "#0B4F6C", "#0C637E", "#0D778F", "#0E8A9E",
+        "#119496", "#14968A", "#12857C", "#0F766E",
+    ]
 
     fig = go.Figure()
     fig.add_trace(
@@ -562,8 +584,8 @@ html(
     f'<div><div class="k">Hospital Cohorts</div><div class="v">{n_models} Active Models</div>'
     f'<div class="s">Small (500) · Medium (2k) · Large (10k)</div></div></div>'
     f'<div class="tile"><div class="tile-ico aqua">{SVG_LOCK}</div>'
-    f'<div><div class="k">Differential Privacy</div><div class="v">ε = 10 to 0.5</div>'
-    f'<div class="s">5 privacy budgets + Normal &amp; Tuned</div></div></div>'
+    f'<div><div class="k">Differential Privacy</div><div class="v">ε = 10 to 0.01</div>'
+    f'<div class="s">8 privacy budgets + Normal &amp; Tuned</div></div></div>'
     f'<div class="tile"><div class="tile-ico burgundy">{SVG_ACTIVITY}</div>'
     f'<div><div class="k">Audit Telemetry</div><div class="v">SQLite Live</div>'
     f'<div class="s">Full probability, rounded &amp; label-only</div></div></div>'
@@ -767,24 +789,24 @@ with tab2:
             st.error(f"API error: {e}")
 
     st.divider()
-    html('<div class="sec-title">50-Patient Batch Benchmark</div>')
+    html('<div class="sec-title">500-Patient Batch Benchmark</div>')
     st.caption(
-        "Evaluates 25 training members and 25 held-out non-members across Standard, Tuned, and all 5 DP budgets. "
-        "50% accuracy corresponds to random guessing."
+        "Evaluates 250 training members and 250 held-out non-members across Standard, Tuned, and all 8 DP budgets "
+        "(ε = 10.0 down to 0.01). 50% accuracy corresponds to random guessing."
     )
-    if st.button("Run 50-Patient Benchmark", type="primary"):
-        mem = df[df.IsMember == 1].sample(25, random_state=1)
-        non = df[df.IsMember == 0].sample(25, random_state=1)
+    if st.button("Run 500-Patient Benchmark", type="primary"):
+        mem = df[df.IsMember == 1].sample(250, random_state=1)
+        non = df[df.IsMember == 0].sample(250, random_state=1)
         test = pd.concat([mem.assign(truth=1), non.assign(truth=0)])
+        records = [patient_features(r) for _, r in test.iterrows()]
+        truths = [bool(t) for t in test["truth"]]
         accs = {}
         prog = st.progress(0.0, text="Querying models...")
         try:
             for k, mt in enumerate(MODEL_TYPES):
-                correct = 0
-                for _, r in test.iterrows():
-                    p = predict(size, mt, "full_probability", patient_features(r))["probability"]
-                    correct += int((confidence(p) >= thr) == bool(r.truth))
-                accs[mt] = 100.0 * correct / len(test)
+                probs = predict_batch(size, mt, "full_probability", records)["probabilities"]
+                correct = sum(int((confidence(p) >= thr) == t) for p, t in zip(probs, truths))
+                accs[mt] = 100.0 * correct / len(truths)
                 prog.progress((k + 1) / len(MODEL_TYPES), text=f"Evaluated {size}_{mt}")
             prog.empty()
 
@@ -794,13 +816,13 @@ with tab2:
 
             k1, k2, k3, k4 = st.columns(4)
             with k1:
-                kpi_card("Standard Model", f"{accs['normal']:.0f}%", "Unprotected baseline", "burgundy" if accs["normal"] > 55 else "")
+                kpi_card("Standard Model", f"{accs['normal']:.1f}%", "Unprotected baseline", "burgundy" if accs["normal"] > 55 else "")
             with k2:
-                kpi_card("Tuned Model", f"{accs['tuned']:.0f}%", "Regularized depth", "amber")
+                kpi_card("Tuned Model", f"{accs['tuned']:.1f}%", "Regularized depth", "amber")
             with k3:
-                kpi_card("Best DP Model", f"{best_dp:.0f}%", best_dp_model, "aqua")
+                kpi_card("Best DP Model", f"{best_dp:.1f}%", best_dp_model, "aqua")
             with k4:
-                kpi_card("Leakage Reduction", f"{gain:+.0f} pp", "vs. Standard model", "aqua" if gain > 0 else "")
+                kpi_card("Leakage Reduction", f"{gain:+.1f} pp", "vs. Standard model", "aqua" if gain > 0 else "")
 
             st.plotly_chart(benchmark_chart(accs, size, thr), width="stretch", config={"displayModeBar": False})
         except requests.RequestException as e:

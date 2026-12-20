@@ -491,6 +491,7 @@ def benchmark_chart(accs: dict, size: str, thr: float):
             textfont=dict(size=12, color="#1D1D1F"),
             hovertemplate="<b>%{x}</b><br>Attack Accuracy: %{y:.1f}%<extra></extra>",
             width=0.52,
+            showlegend=False,
         )
     )
     fig.add_hline(
@@ -498,9 +499,16 @@ def benchmark_chart(accs: dict, size: str, thr: float):
         line_dash="dot",
         line_color=BURGUNDY,
         line_width=1.8,
-        annotation_text="50% Random Guess Baseline",
-        annotation_position="top right",
-        annotation_font=dict(color=BURGUNDY, size=12),
+    )
+    fig.add_trace(
+        go.Scatter(
+            x=[None],
+            y=[None],
+            mode="lines",
+            line=dict(color=BURGUNDY, width=2, dash="dot"),
+            name="50% Random Guess Baseline",
+            hoverinfo="skip",
+        )
     )
     fig.update_layout(
         title=dict(
@@ -519,9 +527,18 @@ def benchmark_chart(accs: dict, size: str, thr: float):
         xaxis=dict(tickfont=dict(color="#1D1D1F", size=12), showgrid=False),
         paper_bgcolor="#FFFFFF",
         plot_bgcolor="#FFFFFF",
-        margin=dict(l=20, r=20, t=54, b=20),
-        height=390,
-        showlegend=False,
+        margin=dict(l=20, r=20, t=62, b=20),
+        height=395,
+        showlegend=True,
+        legend=dict(
+            orientation="h",
+            yanchor="bottom",
+            y=1.02,
+            xanchor="right",
+            x=1.0,
+            font=dict(color=BURGUNDY, size=12),
+            bgcolor="rgba(255,255,255,0)",
+        ),
         font=dict(family="-apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif"),
     )
     return fig
@@ -770,7 +787,7 @@ with tab2:
                     f'<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">'
                     f'<div class="lbl">Standard Model · {size}_normal</div>{pill}</div>'
                     f'<div class="val">{cs:.3f}</div>'
-                    f'<div class="sub">Attack confidence · P(diabetes) = {p_std:.4f}</div>'
+                    f'<div class="sub">Max class confidence · P(diabetes) = {p_std:.4f}</div>'
                     f'{confidence_meter(cs, thr, BURGUNDY if leak else AMBER)}'
                     f'</div>'
                 )
@@ -782,7 +799,7 @@ with tab2:
                     f'<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">'
                     f'<div class="lbl">DP Protected · {size}_{dp_model}</div>{pill}</div>'
                     f'<div class="val">{cd:.3f}</div>'
-                    f'<div class="sub">Attack confidence · P(diabetes) = {p_dp:.4f}</div>'
+                    f'<div class="sub">Max class confidence · P(diabetes) = {p_dp:.4f}</div>'
                     f'{confidence_meter(cd, thr, BURGUNDY if leak else SEA_GREEN)}'
                     f'</div>'
                 )
